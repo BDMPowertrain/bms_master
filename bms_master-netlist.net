@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-5sc53_z2/bms_master.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-8xk993yv/bms_master.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -21,7 +21,7 @@
 		(textvar
 			(name "FABRICATION_NOTES") "FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	FABRICATE PER IPC-6012A CLASS 2.\n\n2)	OUTLINE DEFINED IN SEPARATE GERBER FILE WITH\n	\"Edge_Cuts.GBR\" SUFFIX.\n\n	DIMENSIONS OF CIRCUMSIZED RECTANGLE SHOWN ON THIS\n	DRAWING FOR REFERENCE ONLY.\n\n3)	SEE SEPARATE DRILL FILES WITH \".DRL\" SUFFIX \n	FOR HOLE LOCATIONS.\n\n	SELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING \n	FOR REFERENCE ONLY.\n\n4)	SURFACE FINISH: IMMERSION GOLD\n\n5)	SOLDERMASK ON BOTH SIDES OF THE BOARD SHALL \n	BE LPI, COLOR BLUE.\n\n6)	SILK SCREEN LEGEND TO BE APPLIED PER LAYER \n	STACKUP USING WHITE NON-CONDUCTIVE EPOXY INK.\n\n7)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS \n	SOLDERMASK OPENED IN GERBER.\n\n8)	VENDOR SHOULD FOLLOW ROHS COMPLIANT PROCESS \n	AND Pb FREE FOR MANUFACTURING\n\n9)	PCB MATERIAL REQUIREMENTS:\n\n	A.	FLAMMABILITY RATING MUST MEET OR EXCEED \n		UL94V-0 REQUIREMENTS.\n	B.	Tg 170 C OR EQUIVALENT.\n	C.	EQUIVALENT MATERIAL SHALL BE RoHS COMPLIANT, \n		HALOGEN FREE AND APPROVED BY BLUE DEVIL MOTOR SPORTS.\n\n10)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:\n\n	BOARD SIZE				100.000 × 50.000 mm\n	BOARD THICKNESS		1.581 mm\n	TRACE WIDTH			0.200 mm\n	TRACE TO TRACE		-0.000 mm\n	MIN. HOLE (PTH)			0.250 mm\n	MIN. HOLE (NPTH)		1.400 mm\n	ANNULAR RING			0.150 mm\n	COPPER TO HOLE		0.254 mm\n	COPPER TO EDGE		0.500 mm\n	HOLE TO HOLE			0.254 mm\n\n11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.\n\n12)	CONFIRM SPACE WIDTHS AND SPACINGS.")
 		(textvar
-			(name "GIT_HASH_PCB") "17caac0")
+			(name "GIT_HASH_PCB") "e68f13f")
 		(textvar
 			(name "GIT_HASH_SCH") "45e7b92")
 		(textvar
@@ -41,9 +41,9 @@
 			(name "RELEASE_BODY_4")
 		)
 		(textvar
-			(name "RELEASE_DATE") "17-Nov-2026")
+			(name "RELEASE_DATE") "21-Nov-2026")
 		(textvar
-			(name "RELEASE_DATE_NUM") "2026-11-17")
+			(name "RELEASE_DATE_NUM") "2026-11-21")
 		(textvar
 			(name "RELEASE_TITLE_1")
 		)
@@ -620,6 +620,148 @@
 		)
 	)
 	(components
+		(comp
+			(ref "C19")
+			(value "0.1 µF")
+			(footprint "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+			(datasheet "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71H104KE02-01A-EN_PDF_CERAMICCAPACITORSMD")
+			(description "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
+			(fields
+				(field
+					(name "Manufacturer") "Murata Electronics")
+				(field
+					(name "Manufacturer Part Number") "GCM155R71H104KE02J")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71H104KE02-01A-EN_PDF_CERAMICCAPACITORSMD")
+				(field
+					(name "Description") "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
+			)
+			(libsource
+				(lib "remote_gcm155r71h104ke02j")
+				(part "C")
+				(description "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata Electronics")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "GCM155R71H104KE02J")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "777e7774-5d06-4f92-ab8a-50d5c4bc38b1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
 		(comp
 			(ref "J1")
 			(value "0430450200")
@@ -1338,15 +1480,25 @@
 		)
 		(comp
 			(ref "J5")
-			(value "0436500600")
-			(footprint "remote_0436500600:CONN_SD-43650-001_06_MOL")
-			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500600_sd.pdf?inline")
-			(description "Connector Header Through Hole, Right Angle 6 position 0.118\" (3.00mm)")
+			(value "0436500501")
+			(footprint "remote_0436500501:CONN_SD-43650-001_05_MOL")
+			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
+			(description "Connector Header Through Hole, Right Angle 5 position 0.118\" (3.00mm)")
 			(fields
+				(field
+					(name "DATASHEET_URL") "https://snapeda.s3.amazonaws.com/media/molex06252021/43650.pdf")
+				(field
+					(name "MANUFACTURER") "Molex")
+				(field
+					(name "MFR_NAME") "Molex")
+				(field
+					(name "MPN") "436500501")
+				(field
+					(name "SOURCE_URL") "https://www.snapeda.com/parts/436500501/Molex/view-part/")
 				(field
 					(name "Manufacturer") "Molex")
 				(field
-					(name "Manufacturer Part Number") "0436500600")
+					(name "Manufacturer Part Number") "0436500501")
 				(field
 					(name "Vendor")
 				)
@@ -1378,16 +1530,36 @@
 					(name "SAP Code")
 				)
 				(field
-					(name "Footprint") "remote_0436500600:CONN_SD-43650-001_06_MOL")
+					(name "Footprint") "remote_0436500501:CONN_SD-43650-001_05_MOL")
 				(field
-					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500600_sd.pdf?inline")
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
 				(field
-					(name "Description") "Connector Header Through Hole, Right Angle 6 position 0.118\" (3.00mm)")
+					(name "Description") "Connector Header Through Hole, Right Angle 5 position 0.118\" (3.00mm)")
 			)
 			(libsource
-				(lib "remote_0436500600")
-				(part "0436500600")
-				(description "Connector Header Through Hole, Right Angle 6 position 0.118\" (3.00mm)")
+				(lib "remote_0436500501")
+				(part "436500501")
+				(description "Connector Header Through Hole, Right Angle 5 position 0.118\" (3.00mm)")
+			)
+			(property
+				(name "DATASHEET_URL")
+				(value "https://snapeda.s3.amazonaws.com/media/molex06252021/43650.pdf")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "Molex")
+			)
+			(property
+				(name "MFR_NAME")
+				(value "Molex")
+			)
+			(property
+				(name "MPN")
+				(value "436500501")
+			)
+			(property
+				(name "SOURCE_URL")
+				(value "https://www.snapeda.com/parts/436500501/Molex/view-part/")
 			)
 			(property
 				(name "Manufacturer")
@@ -1395,7 +1567,7 @@
 			)
 			(property
 				(name "Manufacturer Part Number")
-				(value "0436500600")
+				(value "0436500501")
 			)
 			(property
 				(name "Vendor")
@@ -1445,19 +1617,11 @@
 				(name "Sheetfile")
 				(value "connectors.kicad_sch")
 			)
-			(property
-				(name "ki_keywords")
-				(value "0436500600")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CONN_SD-43650-001_09_MOL")
-			)
 			(sheetpath
 				(names "/Project Architecture/Connectors/")
 				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
 			)
-			(tstamps "03b0d747-2965-43ac-9ac2-e4063cbf875f")
+			(tstamps "644b2e5a-075a-4945-9220-ce2d6ee1033b")
 			(units
 				(unit
 					(name "A")
@@ -1477,17 +1641,1684 @@
 						(pin
 							(num "5")
 						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J6")
+			(value "0436500302")
+			(footprint "remote_0436500302:CONN_SD-43650-001_03_MOL")
+			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
+			(description "Connector Header Through Hole, Right Angle 3 position 0.118\" (3.00mm)")
+			(fields
+				(field
+					(name "DATASHEET_URL") "https://snapeda.s3.amazonaws.com/media/molex06252021/43650.pdf")
+				(field
+					(name "MANUFACTURER") "Molex")
+				(field
+					(name "MFR_NAME") "Molex")
+				(field
+					(name "MPN") "436500302")
+				(field
+					(name "SOURCE_URL") "https://www.snapeda.com/parts/436500302/Molex/view-part/")
+				(field
+					(name "Manufacturer") "Molex")
+				(field
+					(name "Manufacturer Part Number") "0436500302")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_0436500302:CONN_SD-43650-001_03_MOL")
+				(field
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
+				(field
+					(name "Description") "Connector Header Through Hole, Right Angle 3 position 0.118\" (3.00mm)")
+			)
+			(libsource
+				(lib "remote_0436500302")
+				(part "436500302")
+				(description "Connector Header Through Hole, Right Angle 3 position 0.118\" (3.00mm)")
+			)
+			(property
+				(name "DATASHEET_URL")
+				(value "https://snapeda.s3.amazonaws.com/media/molex06252021/43650.pdf")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "Molex")
+			)
+			(property
+				(name "MFR_NAME")
+				(value "Molex")
+			)
+			(property
+				(name "MPN")
+				(value "436500302")
+			)
+			(property
+				(name "SOURCE_URL")
+				(value "https://www.snapeda.com/parts/436500302/Molex/view-part/")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Molex")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "0436500302")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "14189f87-c389-4c74-9570-fbf3a64dfed8")
+			(units
+				(unit
+					(name "A")
+					(pins
 						(pin
-							(num "6")
+							(num "1")
 						)
 						(pin
-							(num "7")
+							(num "2")
 						)
 						(pin
-							(num "8")
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J7")
+			(value "0436500200")
+			(footprint "remote_0436500200:CONN_SD-43650-001_02_MOL")
+			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500200_sd.pdf?inline")
+			(description "Connector Header Through Hole, Right Angle 2 position 0.118\" (3.00mm)")
+			(fields
+				(field
+					(name "Manufacturer") "Molex")
+				(field
+					(name "Manufacturer Part Number") "0436500200")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_0436500200:CONN_SD-43650-001_02_MOL")
+				(field
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500200_sd.pdf?inline")
+				(field
+					(name "Description") "Connector Header Through Hole, Right Angle 2 position 0.118\" (3.00mm)")
+			)
+			(libsource
+				(lib "remote_0436500200")
+				(part "0436500200")
+				(description "Connector Header Through Hole, Right Angle 2 position 0.118\" (3.00mm)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Molex")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "0436500200")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "f897c542-c58b-4df0-84b8-acf0d7be1255")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
 						)
 						(pin
-							(num "9")
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J8")
+			(value "0430450200")
+			(footprint "remote_0430450200:CONN_SD-43045-001_02_MOL")
+			(datasheet "https://tools.molex.com/pdm_docs/ps/PS-43045.pdf")
+			(description "Connector Header Through Hole, Right Angle 2 position")
+			(fields
+				(field
+					(name "Manufacturer") "Molex")
+				(field
+					(name "Manufacturer Part Number") "0430450200")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_0430450200:CONN_SD-43045-001_02_MOL")
+				(field
+					(name "Datasheet") "https://tools.molex.com/pdm_docs/ps/PS-43045.pdf")
+				(field
+					(name "Description") "Connector Header Through Hole, Right Angle 2 position")
+			)
+			(libsource
+				(lib "remote_0430450200")
+				(part "0430450200")
+				(description "Connector Header Through Hole, Right Angle 2 position")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Molex")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "0430450200")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "9b76f402-605c-4f85-9ce3-88874e50a9f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R27")
+			(value "1k")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+			(description "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "Panasonic Industry")
+				(field
+					(name "Manufacturer Part Number") "ERJ-2RKF1001X")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+				(field
+					(name "Description") "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(libsource
+				(lib "remote_erj-2rkf1001x")
+				(part "R_US")
+				(description "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Panasonic Industry")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ERJ-2RKF1001X")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "664387a3-1980-4622-b2e9-8139d15f063d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R32")
+			(value "10k")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Manufacturer Part Number") "RC0402JR-0710KL")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			)
+			(libsource
+				(lib "remote_rc0402jr-0710kl")
+				(part "RT0402BRD0710KL")
+				(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "RC0402JR-0710KL")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "a51aa1c6-5f00-4458-90dd-b0fbac8e22e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U9")
+			(value "ESD9B5.0ST5G")
+			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(fields
+				(field
+					(name "MF")
+				)
+				(field
+					(name "PACKAGE")
+				)
+				(field
+					(name "PRICE")
+				)
+				(field
+					(name "MP")
+				)
+				(field
+					(name "AVAILABILITY")
+				)
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+				(field
+					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(libsource
+				(lib "remote_esd9b5.0st5g")
+				(part "ESD9B5.0ST5G")
+				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(property
+				(name "MF")
+				(value "")
+			)
+			(property
+				(name "PACKAGE")
+				(value "")
+			)
+			(property
+				(name "PRICE")
+				(value "")
+			)
+			(property
+				(name "MP")
+				(value "")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ESD9B5.0ST5G")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "2482b90a-2b4e-488a-89be-d237697f0f0b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U11")
+			(value "ESD9B5.0ST5G")
+			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(fields
+				(field
+					(name "MF")
+				)
+				(field
+					(name "PACKAGE")
+				)
+				(field
+					(name "PRICE")
+				)
+				(field
+					(name "MP")
+				)
+				(field
+					(name "AVAILABILITY")
+				)
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+				(field
+					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(libsource
+				(lib "remote_esd9b5.0st5g")
+				(part "ESD9B5.0ST5G")
+				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(property
+				(name "MF")
+				(value "")
+			)
+			(property
+				(name "PACKAGE")
+				(value "")
+			)
+			(property
+				(name "PRICE")
+				(value "")
+			)
+			(property
+				(name "MP")
+				(value "")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ESD9B5.0ST5G")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "b919385e-3ceb-477e-a56c-8ba016706bf4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U12")
+			(value "ESD9B5.0ST5G")
+			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(fields
+				(field
+					(name "MF")
+				)
+				(field
+					(name "PACKAGE")
+				)
+				(field
+					(name "PRICE")
+				)
+				(field
+					(name "MP")
+				)
+				(field
+					(name "AVAILABILITY")
+				)
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+				(field
+					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(libsource
+				(lib "remote_esd9b5.0st5g")
+				(part "ESD9B5.0ST5G")
+				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(property
+				(name "MF")
+				(value "")
+			)
+			(property
+				(name "PACKAGE")
+				(value "")
+			)
+			(property
+				(name "PRICE")
+				(value "")
+			)
+			(property
+				(name "MP")
+				(value "")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ESD9B5.0ST5G")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "9db4db29-df66-44c3-b819-5a5341a3d394")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U13")
+			(value "ESD9B5.0ST5G")
+			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(fields
+				(field
+					(name "MF")
+				)
+				(field
+					(name "PACKAGE")
+				)
+				(field
+					(name "PRICE")
+				)
+				(field
+					(name "MP")
+				)
+				(field
+					(name "AVAILABILITY")
+				)
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+				(field
+					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(libsource
+				(lib "remote_esd9b5.0st5g")
+				(part "ESD9B5.0ST5G")
+				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(property
+				(name "MF")
+				(value "")
+			)
+			(property
+				(name "PACKAGE")
+				(value "")
+			)
+			(property
+				(name "PRICE")
+				(value "")
+			)
+			(property
+				(name "MP")
+				(value "")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ESD9B5.0ST5G")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "0fb62876-d99b-4416-b067-64235a3d2d7b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U14")
+			(value "ESD9B5.0ST5G")
+			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(fields
+				(field
+					(name "MF")
+				)
+				(field
+					(name "PACKAGE")
+				)
+				(field
+					(name "PRICE")
+				)
+				(field
+					(name "MP")
+				)
+				(field
+					(name "AVAILABILITY")
+				)
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+				(field
+					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(libsource
+				(lib "remote_esd9b5.0st5g")
+				(part "ESD9B5.0ST5G")
+				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(property
+				(name "MF")
+				(value "")
+			)
+			(property
+				(name "PACKAGE")
+				(value "")
+			)
+			(property
+				(name "PRICE")
+				(value "")
+			)
+			(property
+				(name "MP")
+				(value "")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ESD9B5.0ST5G")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "0fb05e68-7c03-4d16-a37e-053cdf491160")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U15")
+			(value "ESD9B5.0ST5G")
+			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(fields
+				(field
+					(name "MF")
+				)
+				(field
+					(name "PACKAGE")
+				)
+				(field
+					(name "PRICE")
+				)
+				(field
+					(name "MP")
+				)
+				(field
+					(name "AVAILABILITY")
+				)
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+				(field
+					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(libsource
+				(lib "remote_esd9b5.0st5g")
+				(part "ESD9B5.0ST5G")
+				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			)
+			(property
+				(name "MF")
+				(value "")
+			)
+			(property
+				(name "PACKAGE")
+				(value "")
+			)
+			(property
+				(name "PRICE")
+				(value "")
+			)
+			(property
+				(name "MP")
+				(value "")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ESD9B5.0ST5G")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def/")
+			)
+			(tstamps "5dbaf9da-abde-47ec-8ad1-25cfa23de36e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -7691,169 +9522,6 @@
 			)
 		)
 		(comp
-			(ref "U5")
-			(value "ESD9B5.0ST5G")
-			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
-			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
-			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
-			(fields
-				(field
-					(name "MF")
-				)
-				(field
-					(name "PACKAGE")
-				)
-				(field
-					(name "PRICE")
-				)
-				(field
-					(name "MP")
-				)
-				(field
-					(name "AVAILABILITY")
-				)
-				(field
-					(name "Manufacturer") "onsemi")
-				(field
-					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
-				(field
-					(name "Vendor")
-				)
-				(field
-					(name "Vendor Part Number")
-				)
-				(field
-					(name "Mass (g)")
-				)
-				(field
-					(name "RQjC (C/W)")
-				)
-				(field
-					(name "RQjC_top (C/W)")
-				)
-				(field
-					(name "Temp_max (C)")
-				)
-				(field
-					(name "Temp_min (C)")
-				)
-				(field
-					(name "Power Dissipation (W)")
-				)
-				(field
-					(name "Rate")
-				)
-				(field
-					(name "SAP Code")
-				)
-				(field
-					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
-				(field
-					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
-				(field
-					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
-			)
-			(libsource
-				(lib "remote_esd9b5.0st5g")
-				(part "ESD9B5.0ST5G")
-				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
-			)
-			(property
-				(name "MF")
-				(value "")
-			)
-			(property
-				(name "PACKAGE")
-				(value "")
-			)
-			(property
-				(name "PRICE")
-				(value "")
-			)
-			(property
-				(name "MP")
-				(value "")
-			)
-			(property
-				(name "AVAILABILITY")
-				(value "")
-			)
-			(property
-				(name "Manufacturer")
-				(value "onsemi")
-			)
-			(property
-				(name "Manufacturer Part Number")
-				(value "ESD9B5.0ST5G")
-			)
-			(property
-				(name "Vendor")
-				(value "")
-			)
-			(property
-				(name "Vendor Part Number")
-				(value "")
-			)
-			(property
-				(name "Mass (g)")
-				(value "")
-			)
-			(property
-				(name "RQjC (C/W)")
-				(value "")
-			)
-			(property
-				(name "RQjC_top (C/W)")
-				(value "")
-			)
-			(property
-				(name "Temp_max (C)")
-				(value "")
-			)
-			(property
-				(name "Temp_min (C)")
-				(value "")
-			)
-			(property
-				(name "Power Dissipation (W)")
-				(value "")
-			)
-			(property
-				(name "Rate")
-				(value "")
-			)
-			(property
-				(name "SAP Code")
-				(value "")
-			)
-			(property
-				(name "Sheetname")
-				(value "BMS_OK & Indicators")
-			)
-			(property
-				(name "Sheetfile")
-				(value "bms_ok_and_indicators.kicad_sch")
-			)
-			(sheetpath
-				(names "/Project Architecture/BMS_OK & Indicators/")
-				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/171c5d79-4c15-4ec3-a1b7-6f0eaa461925/")
-			)
-			(tstamps "1a1b1198-baaf-4758-b595-2558df2d9420")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "U6")
 			(value "SN74LVC2G04DCKR")
 			(footprint "remote_sn74lvc2g04dckr:DCK0006A_N")
@@ -8144,148 +9812,6 @@
 			)
 		)
 		(comp
-			(ref "C14")
-			(value "10 nF")
-			(footprint "remote_cl05a105ko5nnnc:C_0402_1005Metric")
-			(datasheet "https://yageogroup.com/content/datasheet/asset/file/KEM_C1090_X7R_ESD")
-			(description "10000pf (10 nF or 0.01 uF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
-			(fields
-				(field
-					(name "Manufacturer") "KEMET")
-				(field
-					(name "Manufacturer Part Number") "C0402C103K5RECAUTO")
-				(field
-					(name "Vendor")
-				)
-				(field
-					(name "Vendor Part Number")
-				)
-				(field
-					(name "Mass (g)")
-				)
-				(field
-					(name "RQjC (C/W)")
-				)
-				(field
-					(name "RQjC_top (C/W)")
-				)
-				(field
-					(name "Temp_max (C)")
-				)
-				(field
-					(name "Temp_min (C)")
-				)
-				(field
-					(name "Power Dissipation (W)")
-				)
-				(field
-					(name "Rate")
-				)
-				(field
-					(name "SAP Code")
-				)
-				(field
-					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
-				(field
-					(name "Footprint") "remote_cl05a105ko5nnnc:C_0402_1005Metric")
-				(field
-					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/KEM_C1090_X7R_ESD")
-				(field
-					(name "Description") "10000pf (10 nF or 0.01 uF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
-			)
-			(libsource
-				(lib "remote_c0402c103k5recauto")
-				(part "C")
-				(description "10000pf (10 nF or 0.01 uF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "KEMET")
-			)
-			(property
-				(name "Manufacturer Part Number")
-				(value "C0402C103K5RECAUTO")
-			)
-			(property
-				(name "Vendor")
-				(value "")
-			)
-			(property
-				(name "Vendor Part Number")
-				(value "")
-			)
-			(property
-				(name "Mass (g)")
-				(value "")
-			)
-			(property
-				(name "RQjC (C/W)")
-				(value "")
-			)
-			(property
-				(name "RQjC_top (C/W)")
-				(value "")
-			)
-			(property
-				(name "Temp_max (C)")
-				(value "")
-			)
-			(property
-				(name "Temp_min (C)")
-				(value "")
-			)
-			(property
-				(name "Power Dissipation (W)")
-				(value "")
-			)
-			(property
-				(name "Rate")
-				(value "")
-			)
-			(property
-				(name "SAP Code")
-				(value "")
-			)
-			(property
-				(name "KiLib_Generator")
-				(value "SMD_2terminal_chip_molded")
-			)
-			(property
-				(name "Sheetname")
-				(value "Inputs & Sensing")
-			)
-			(property
-				(name "Sheetfile")
-				(value "inputs_and_sensing.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/Project Architecture/Inputs & Sensing/")
-				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
-			)
-			(tstamps "7b07cd38-ca59-442d-a277-265d9e427719")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C15")
 			(value "0.1 µF")
 			(footprint "remote_cl05a105ko5nnnc:C_0402_1005Metric")
@@ -8413,6 +9939,432 @@
 				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
 			)
 			(tstamps "cd3462b2-8d6e-4958-9298-431d1d35b9a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "1 µF")
+			(footprint "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+			(datasheet "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf")
+			(description "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Manufacturer Part Number") "CL05A105KO5NNNC")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf")
+				(field
+					(name "Description") "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			)
+			(libsource
+				(lib "remote_cl05a105ko5nnnc")
+				(part "C")
+				(description "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "CL05A105KO5NNNC")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "f3d14cf6-a955-4e47-8936-51a5d9c29905")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "1 µF")
+			(footprint "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+			(datasheet "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf")
+			(description "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Manufacturer Part Number") "CL05A105KO5NNNC")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf")
+				(field
+					(name "Description") "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			)
+			(libsource
+				(lib "remote_cl05a105ko5nnnc")
+				(part "C")
+				(description "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "CL05A105KO5NNNC")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "80d866ad-295f-47f9-8ceb-746ce26f8b8c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "0.1 µF")
+			(footprint "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+			(datasheet "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71H104KE02-01A-EN_PDF_CERAMICCAPACITORSMD")
+			(description "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
+			(fields
+				(field
+					(name "Manufacturer") "Murata Electronics")
+				(field
+					(name "Manufacturer Part Number") "GCM155R71H104KE02J")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71H104KE02-01A-EN_PDF_CERAMICCAPACITORSMD")
+				(field
+					(name "Description") "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
+			)
+			(libsource
+				(lib "remote_gcm155r71h104ke02j")
+				(part "C")
+				(description "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata Electronics")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "GCM155R71H104KE02J")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "bb2c6f41-4828-4466-9a36-1c5e2e40e2d7")
 			(units
 				(unit
 					(name "A")
@@ -8844,290 +10796,6 @@
 			)
 		)
 		(comp
-			(ref "R24")
-			(value "10k")
-			(footprint "remote_rcs060359r0fkea:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/20035/dcrcwe3.pdf")
-			(description "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film")
-			(fields
-				(field
-					(name "Manufacturer") "Vishay Dale")
-				(field
-					(name "Manufacturer Part Number") "CRCW060310K0FKEA")
-				(field
-					(name "Vendor")
-				)
-				(field
-					(name "Vendor Part Number")
-				)
-				(field
-					(name "Mass (g)")
-				)
-				(field
-					(name "RQjC (C/W)")
-				)
-				(field
-					(name "RQjC_top (C/W)")
-				)
-				(field
-					(name "Temp_max (C)")
-				)
-				(field
-					(name "Temp_min (C)")
-				)
-				(field
-					(name "Power Dissipation (W)")
-				)
-				(field
-					(name "Rate")
-				)
-				(field
-					(name "SAP Code")
-				)
-				(field
-					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
-				(field
-					(name "Footprint") "remote_rcs060359r0fkea:R_0603_1608Metric")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/20035/dcrcwe3.pdf")
-				(field
-					(name "Description") "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film")
-			)
-			(libsource
-				(lib "remote_rc0402jr-0710kl")
-				(part "RT0402BRD0710KL")
-				(description "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Vishay Dale")
-			)
-			(property
-				(name "Manufacturer Part Number")
-				(value "CRCW060310K0FKEA")
-			)
-			(property
-				(name "Vendor")
-				(value "")
-			)
-			(property
-				(name "Vendor Part Number")
-				(value "")
-			)
-			(property
-				(name "Mass (g)")
-				(value "")
-			)
-			(property
-				(name "RQjC (C/W)")
-				(value "")
-			)
-			(property
-				(name "RQjC_top (C/W)")
-				(value "")
-			)
-			(property
-				(name "Temp_max (C)")
-				(value "")
-			)
-			(property
-				(name "Temp_min (C)")
-				(value "")
-			)
-			(property
-				(name "Power Dissipation (W)")
-				(value "")
-			)
-			(property
-				(name "Rate")
-				(value "")
-			)
-			(property
-				(name "SAP Code")
-				(value "")
-			)
-			(property
-				(name "KiLib_Generator")
-				(value "SMD_2terminal_chip_molded")
-			)
-			(property
-				(name "Sheetname")
-				(value "Inputs & Sensing")
-			)
-			(property
-				(name "Sheetfile")
-				(value "inputs_and_sensing.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Project Architecture/Inputs & Sensing/")
-				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
-			)
-			(tstamps "813889bb-7dc4-46cd-8e48-3e9567e1e44d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R25")
-			(value "10k")
-			(footprint "remote_rcs060359r0fkea:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/20035/dcrcwe3.pdf")
-			(description "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film")
-			(fields
-				(field
-					(name "Manufacturer") "Vishay Dale")
-				(field
-					(name "Manufacturer Part Number") "CRCW060310K0FKEA")
-				(field
-					(name "Vendor")
-				)
-				(field
-					(name "Vendor Part Number")
-				)
-				(field
-					(name "Mass (g)")
-				)
-				(field
-					(name "RQjC (C/W)")
-				)
-				(field
-					(name "RQjC_top (C/W)")
-				)
-				(field
-					(name "Temp_max (C)")
-				)
-				(field
-					(name "Temp_min (C)")
-				)
-				(field
-					(name "Power Dissipation (W)")
-				)
-				(field
-					(name "Rate")
-				)
-				(field
-					(name "SAP Code")
-				)
-				(field
-					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
-				(field
-					(name "Footprint") "remote_rcs060359r0fkea:R_0603_1608Metric")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/20035/dcrcwe3.pdf")
-				(field
-					(name "Description") "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film")
-			)
-			(libsource
-				(lib "remote_rc0402jr-0710kl")
-				(part "RT0402BRD0710KL")
-				(description "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Vishay Dale")
-			)
-			(property
-				(name "Manufacturer Part Number")
-				(value "CRCW060310K0FKEA")
-			)
-			(property
-				(name "Vendor")
-				(value "")
-			)
-			(property
-				(name "Vendor Part Number")
-				(value "")
-			)
-			(property
-				(name "Mass (g)")
-				(value "")
-			)
-			(property
-				(name "RQjC (C/W)")
-				(value "")
-			)
-			(property
-				(name "RQjC_top (C/W)")
-				(value "")
-			)
-			(property
-				(name "Temp_max (C)")
-				(value "")
-			)
-			(property
-				(name "Temp_min (C)")
-				(value "")
-			)
-			(property
-				(name "Power Dissipation (W)")
-				(value "")
-			)
-			(property
-				(name "Rate")
-				(value "")
-			)
-			(property
-				(name "SAP Code")
-				(value "")
-			)
-			(property
-				(name "KiLib_Generator")
-				(value "SMD_2terminal_chip_molded")
-			)
-			(property
-				(name "Sheetname")
-				(value "Inputs & Sensing")
-			)
-			(property
-				(name "Sheetfile")
-				(value "inputs_and_sensing.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/Project Architecture/Inputs & Sensing/")
-				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
-			)
-			(tstamps "297b3cfd-b00f-493d-bc04-9486aa9f9069")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R26")
 			(value "10k")
 			(footprint "remote_rcs060359r0fkea:R_0603_1608Metric")
@@ -9255,6 +10923,574 @@
 				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
 			)
 			(tstamps "0385c121-274e-448b-b048-67efc3f5a820")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R28")
+			(value "10k")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Manufacturer Part Number") "RC0402JR-0710KL")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			)
+			(libsource
+				(lib "")
+				(part "RT0402BRD0710KL_1")
+				(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "RC0402JR-0710KL")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "17dbb113-89d7-42ac-b91c-ebf6d1a15aad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R29")
+			(value "10k")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Manufacturer Part Number") "RC0402JR-0710KL")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			)
+			(libsource
+				(lib "")
+				(part "RT0402BRD0710KL_1")
+				(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "RC0402JR-0710KL")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "aa639fcc-d162-418f-b852-21b5db9d6804")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R30")
+			(value "1k")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+			(description "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "Panasonic Industry")
+				(field
+					(name "Manufacturer Part Number") "ERJ-2RKF1001X")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+				(field
+					(name "Description") "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(libsource
+				(lib "remote_erj-2rkf1001x")
+				(part "R_US")
+				(description "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Panasonic Industry")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ERJ-2RKF1001X")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "2099fcff-50b4-4e5b-bc23-bd17e0b561fd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R31")
+			(value "1k")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+			(description "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "Panasonic Industry")
+				(field
+					(name "Manufacturer Part Number") "ERJ-2RKF1001X")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+				(field
+					(name "Description") "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(libsource
+				(lib "remote_erj-2rkf1001x")
+				(part "R_US")
+				(description "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Panasonic Industry")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ERJ-2RKF1001X")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "2cad77e8-f186-4107-ab04-6e9f9cbc531a")
 			(units
 				(unit
 					(name "A")
@@ -9554,31 +11790,24 @@
 			)
 		)
 		(comp
-			(ref "U8")
-			(value "ESD9B5.0ST5G")
-			(footprint "remote_esd9b3.3st5g:SODFL1006X40N")
-			(datasheet "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
-			(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+			(ref "U10")
+			(value "OPA2333AIDGKR")
+			(footprint "remote_opa2333aidgkr:SOP65P490X110-8N")
+			(datasheet "https://www.ti.com/lit/ds/symlink/opa2333.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795226462320&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa2333")
+			(description "CMOS, Zero-Drift Amplifier 2 Circuit Rail-to-Rail 8-VSSOP")
 			(fields
 				(field
-					(name "MF")
-				)
+					(name "DATASHEET_URL") "http://www.ti.com/lit/gpn/opa2333")
 				(field
-					(name "PACKAGE")
-				)
+					(name "MANUFACTURER") "Texas Instruments")
 				(field
-					(name "PRICE")
-				)
+					(name "MPN") "OPA2333AIDGKR")
 				(field
-					(name "MP")
-				)
+					(name "SOURCE_URL") "https://www.snapeda.com/parts/OPA2333AIDGKR/Texas+Instruments/view-part/")
 				(field
-					(name "AVAILABILITY")
-				)
+					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "Manufacturer") "onsemi")
-				(field
-					(name "Manufacturer Part Number") "ESD9B5.0ST5G")
+					(name "Manufacturer Part Number") "OPA2333AIDGKR")
 				(field
 					(name "Vendor")
 				)
@@ -9610,44 +11839,40 @@
 					(name "SAP Code")
 				)
 				(field
-					(name "Footprint") "remote_esd9b3.3st5g:SODFL1006X40N")
+					(name "Footprint") "remote_opa2333aidgkr:SOP65P490X110-8N")
 				(field
-					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf")
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/opa2333.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795226462320&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa2333")
 				(field
-					(name "Description") "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+					(name "Description") "CMOS, Zero-Drift Amplifier 2 Circuit Rail-to-Rail 8-VSSOP")
 			)
 			(libsource
-				(lib "remote_esd9b5.0st5g")
-				(part "ESD9B5.0ST5G")
-				(description "Clamp Ipp Tvs Diode Surface Mount SOD-923")
+				(lib "remote_opa2333aidgkr")
+				(part "OPA2333AIDGKR")
+				(description "CMOS, Zero-Drift Amplifier 2 Circuit Rail-to-Rail 8-VSSOP")
 			)
 			(property
-				(name "MF")
-				(value "")
+				(name "DATASHEET_URL")
+				(value "http://www.ti.com/lit/gpn/opa2333")
 			)
 			(property
-				(name "PACKAGE")
-				(value "")
+				(name "MANUFACTURER")
+				(value "Texas Instruments")
 			)
 			(property
-				(name "PRICE")
-				(value "")
+				(name "MPN")
+				(value "OPA2333AIDGKR")
 			)
 			(property
-				(name "MP")
-				(value "")
-			)
-			(property
-				(name "AVAILABILITY")
-				(value "")
+				(name "SOURCE_URL")
+				(value "https://www.snapeda.com/parts/OPA2333AIDGKR/Texas+Instruments/view-part/")
 			)
 			(property
 				(name "Manufacturer")
-				(value "onsemi")
+				(value "Texas Instruments")
 			)
 			(property
 				(name "Manufacturer Part Number")
-				(value "ESD9B5.0ST5G")
+				(value "OPA2333AIDGKR")
 			)
 			(property
 				(name "Vendor")
@@ -9701,16 +11926,34 @@
 				(names "/Project Architecture/Inputs & Sensing/")
 				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
 			)
-			(tstamps "fdcb58db-de63-464e-8a4f-1c6a2d0aa61d")
+			(tstamps "ac26e497-1cc5-4eba-b6ba-dd2a92ed0c68")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "1")
+							(num "3")
 						)
 						(pin
 							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "4")
 						)
 					)
 				)
@@ -10478,6 +12721,73 @@
 			)
 		)
 		(libpart
+			(lib "")
+			(part "RT0402BRD0710KL_1")
+			(description "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+			(docs "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "10k")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Manufacturer Part Number") "RC0402JR-0710KL")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
 			(lib "Mechanical")
 			(part "Fiducial")
 			(description "Fiducial Marker")
@@ -10650,28 +12960,35 @@
 			)
 		)
 		(libpart
-			(lib "remote_0436500600")
-			(part "0436500600")
-			(description "Connector Header Through Hole, Right Angle 6 position 0.118\" (3.00mm)")
-			(docs "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500600_sd.pdf?inline")
-			(footprints
-				(fp "CONN_SD-43650-001_09_MOL")
-			)
+			(lib "remote_0436500302")
+			(part "436500302")
+			(description "Connector Header Through Hole, Right Angle 3 position 0.118\" (3.00mm)")
+			(docs "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
 			(fields
 				(field
 					(name "Reference") "J")
 				(field
-					(name "Value") "0436500600")
+					(name "Value") "0436500302")
 				(field
-					(name "Footprint") "remote_0436500600:CONN_SD-43650-001_06_MOL")
+					(name "Footprint") "remote_0436500302:CONN_SD-43650-001_03_MOL")
 				(field
-					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500600_sd.pdf?inline")
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
 				(field
-					(name "Description") "Connector Header Through Hole, Right Angle 6 position 0.118\" (3.00mm)")
+					(name "Description") "Connector Header Through Hole, Right Angle 3 position 0.118\" (3.00mm)")
+				(field
+					(name "DATASHEET_URL") "https://snapeda.s3.amazonaws.com/media/molex06252021/43650.pdf")
+				(field
+					(name "MANUFACTURER") "Molex")
+				(field
+					(name "MFR_NAME") "Molex")
+				(field
+					(name "MPN") "436500302")
+				(field
+					(name "SOURCE_URL") "https://www.snapeda.com/parts/436500302/Molex/view-part/")
 				(field
 					(name "Manufacturer") "Molex")
 				(field
-					(name "Manufacturer Part Number") "0436500600")
+					(name "Manufacturer Part Number") "0436500302")
 				(field
 					(name "Vendor")
 				)
@@ -10707,47 +13024,106 @@
 				(pin
 					(num "1")
 					(name "1")
-					(type "unspecified")
+					(type "passive")
 				)
 				(pin
 					(num "2")
 					(name "2")
-					(type "unspecified")
+					(type "passive")
 				)
 				(pin
 					(num "3")
 					(name "3")
-					(type "unspecified")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "remote_0436500501")
+			(part "436500501")
+			(description "Connector Header Through Hole, Right Angle 5 position 0.118\" (3.00mm)")
+			(docs "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "0436500501")
+				(field
+					(name "Footprint") "remote_0436500501:CONN_SD-43650-001_05_MOL")
+				(field
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/436/43650/PS-43650-001.pdf?inline")
+				(field
+					(name "Description") "Connector Header Through Hole, Right Angle 5 position 0.118\" (3.00mm)")
+				(field
+					(name "DATASHEET_URL") "https://snapeda.s3.amazonaws.com/media/molex06252021/43650.pdf")
+				(field
+					(name "MANUFACTURER") "Molex")
+				(field
+					(name "MFR_NAME") "Molex")
+				(field
+					(name "MPN") "436500501")
+				(field
+					(name "SOURCE_URL") "https://www.snapeda.com/parts/436500501/Molex/view-part/")
+				(field
+					(name "Manufacturer") "Molex")
+				(field
+					(name "Manufacturer Part Number") "0436500501")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
 				)
 				(pin
 					(num "4")
 					(name "4")
-					(type "unspecified")
+					(type "passive")
 				)
 				(pin
 					(num "5")
 					(name "5")
-					(type "unspecified")
-				)
-				(pin
-					(num "6")
-					(name "6")
-					(type "unspecified")
-				)
-				(pin
-					(num "7")
-					(name "7")
-					(type "unspecified")
-				)
-				(pin
-					(num "8")
-					(name "8")
-					(type "unspecified")
-				)
-				(pin
-					(num "9")
-					(name "9")
-					(type "unspecified")
+					(type "passive")
 				)
 			)
 		)
@@ -11029,6 +13405,73 @@
 					(name "Manufacturer") "KEMET")
 				(field
 					(name "Manufacturer Part Number") "C0402C103K5RECAUTO")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "remote_cl05a105ko5nnnc")
+			(part "C")
+			(description "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+			(docs "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "1 µF")
+				(field
+					(name "Footprint") "remote_cl05a105ko5nnnc:C_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf")
+				(field
+					(name "Description") "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Manufacturer Part Number") "CL05A105KO5NNNC")
 				(field
 					(name "Vendor")
 				)
@@ -12035,6 +14478,108 @@
 			)
 		)
 		(libpart
+			(lib "remote_opa2333aidgkr")
+			(part "OPA2333AIDGKR")
+			(description "CMOS, Zero-Drift Amplifier 2 Circuit Rail-to-Rail 8-VSSOP")
+			(docs "https://www.ti.com/lit/ds/symlink/opa2333.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795226462320&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa2333")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "OPA2333AIDGKR")
+				(field
+					(name "Footprint") "remote_opa2333aidgkr:SOP65P490X110-8N")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/opa2333.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795226462320&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa2333")
+				(field
+					(name "Description") "CMOS, Zero-Drift Amplifier 2 Circuit Rail-to-Rail 8-VSSOP")
+				(field
+					(name "DATASHEET_URL") "http://www.ti.com/lit/gpn/opa2333")
+				(field
+					(name "MANUFACTURER") "Texas Instruments")
+				(field
+					(name "MPN") "OPA2333AIDGKR")
+				(field
+					(name "SOURCE_URL") "https://www.snapeda.com/parts/OPA2333AIDGKR/Texas+Instruments/view-part/")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Manufacturer Part Number") "OPA2333AIDGKR")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT_A")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "-IN_A")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "+IN_A")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "V-")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "+IN_B")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "-IN_B")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "OUT_B")
+					(type "output")
+				)
+				(pin
+					(num "8")
+					(name "V+")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
 			(lib "remote_pesd5v0u2bt-qr")
 			(part "PESD5V0U2BT-QR")
 			(description "Clamp Ipp Tvs Diode Surface Mount TO-236AB, TVS DIODE 5VWM TO236AB")
@@ -12801,6 +15346,16 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C3")
 				(pin "1")
 				(pintype "passive")
@@ -12815,6 +15370,12 @@
 				(ref "J3")
 				(pin "06")
 				(pinfunction "06_06")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "5")
+				(pinfunction "5_5")
 				(pintype "passive")
 			)
 			(node
@@ -12833,12 +15394,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R24")
+				(ref "R3")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R3")
+				(ref "R32")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -12867,6 +15428,12 @@
 				(pin "3")
 				(pinfunction "VIO_3")
 				(pintype "unspecified")
+			)
+			(node
+				(ref "U10")
+				(pin "8")
+				(pinfunction "V+_8")
+				(pintype "power_in")
 			)
 			(node
 				(ref "U4")
@@ -12925,26 +15492,11 @@
 			(name "/Project Architecture/BMS_OK & Indicators/BMS_OK")
 			(class "Default")
 			(node
-				(ref "J5")
+				(ref "J7")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "unspecified")
 			)
-			(node
-				(ref "R15")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "5")
-			(name "/Project Architecture/BMS_OK & Indicators/BMS_OK_LOGIC")
-			(class "Default")
 			(node
 				(ref "R15")
 				(pin "1")
@@ -12961,14 +15513,13 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U4")
-				(pin "4")
-				(pinfunction "Y_4")
-				(pintype "output")
+				(ref "U15")
+				(pin "1")
+				(pintype "passive")
 			)
 		)
 		(net
-			(code "6")
+			(code "5")
 			(name "/Project Architecture/BMS_OK & Indicators/FB.BMS_OK")
 			(class "Default")
 			(node
@@ -12990,7 +15541,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "6")
 			(name "/Project Architecture/BMS_OK & Indicators/FB.NFAULT")
 			(class "Default")
 			(node
@@ -13012,7 +15563,7 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "8")
 			(name "/Project Architecture/BMS_OK & Indicators/NFAULT")
 			(class "Default")
 			(node
@@ -13039,7 +15590,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "9")
 			(name "/Project Architecture/Com. Chip/BAT")
 			(class "Default")
 			(node
@@ -13066,7 +15617,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "10")
 			(name "/Project Architecture/Com. Chip/CVDD")
 			(class "Default")
 			(node
@@ -13082,7 +15633,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "11")
 			(name "/Project Architecture/Com. Chip/DVDD")
 			(class "Default")
 			(node
@@ -13098,7 +15649,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "12")
 			(name "/Project Architecture/Com. Chip/SPI.MISO")
 			(class "Default")
 			(node
@@ -13120,7 +15671,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "13")
 			(name "/Project Architecture/Com. Chip/SPI.MOSI")
 			(class "Default")
 			(node
@@ -13142,7 +15693,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "14")
 			(name "/Project Architecture/Com. Chip/SPI.RDY")
 			(class "Default")
 			(node
@@ -13164,7 +15715,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "15")
 			(name "/Project Architecture/Com. Chip/SPI.SCLK")
 			(class "Default")
 			(node
@@ -13186,7 +15737,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "16")
 			(name "/Project Architecture/Com. Chip/SPI.nCS")
 			(class "Default")
 			(node
@@ -13208,7 +15759,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "18")
 			(name "/Project Architecture/Com. Chip/U1_COMH.N")
 			(class "DAISY,Default")
 			(node
@@ -13234,7 +15785,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "19")
 			(name "/Project Architecture/Com. Chip/U1_COMH.P")
 			(class "DAISY,Default")
 			(node
@@ -13260,7 +15811,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "21")
 			(name "/Project Architecture/Com. Chip/U1_COML.N")
 			(class "DAISY,Default")
 			(node
@@ -13286,7 +15837,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "22")
 			(name "/Project Architecture/Com. Chip/U1_COML.P")
 			(class "DAISY,Default")
 			(node
@@ -13312,7 +15863,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "24")
 			(name "/Project Architecture/Connectors/BOARD_TEMP")
 			(class "Default")
 			(node
@@ -13344,54 +15895,7 @@
 			)
 		)
 		(net
-			(code "26")
-			(name "/Project Architecture/Connectors/CHG_MODE")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "3")
-				(pinfunction "3_3")
-				(pintype "unspecified")
-			)
-			(node
-				(ref "R24")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R25")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U8")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "27")
-			(name "/Project Architecture/Connectors/CHG_MODE_N")
-			(class "Default")
-			(node
-				(ref "C14")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "18")
-				(pinfunction "18_18")
-				(pintype "passive")
-			)
-			(node
-				(ref "R25")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "28")
+			(code "25")
 			(name "/Project Architecture/Connectors/COMH.N")
 			(class "ISO,Default")
 			(node
@@ -13407,7 +15911,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "26")
 			(name "/Project Architecture/Connectors/COMH.P")
 			(class "ISO,Default")
 			(node
@@ -13423,7 +15927,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "28")
 			(name "/Project Architecture/Connectors/COML.N")
 			(class "ISO,Default")
 			(node
@@ -13439,7 +15943,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "29")
 			(name "/Project Architecture/Connectors/COML.P")
 			(class "ISO,Default")
 			(node
@@ -13455,7 +15959,61 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "31")
+			(name "/Project Architecture/Connectors/CURRENT_OUT")
+			(class "Default")
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "05")
+				(pinfunction "05_05")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "06")
+				(pinfunction "06_06")
+				(pintype "passive")
+			)
+			(node
+				(ref "R31")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/Project Architecture/Connectors/CURRENT_REF")
+			(class "Default")
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "09")
+				(pinfunction "09_09")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "10")
+				(pinfunction "10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "R30")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
 			(name "/Project Architecture/Connectors/MCU_BMS_OK")
 			(class "Default")
 			(node
@@ -13474,6 +16032,22 @@
 				(pin "1")
 				(pinfunction "A_1")
 				(pintype "input")
+			)
+		)
+		(net
+			(code "34")
+			(name "/Project Architecture/Connectors/OCD")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "18")
+				(pinfunction "18_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "1")
+				(pintype "passive")
 			)
 		)
 		(net
@@ -13507,9 +16081,9 @@
 			(name "/Project Architecture/Connectors/SDC_SENSE")
 			(class "Default")
 			(node
-				(ref "J5")
-				(pin "6")
-				(pinfunction "6_6")
+				(ref "J8")
+				(pin "2")
+				(pinfunction "2_2")
 				(pintype "unspecified")
 			)
 			(node
@@ -13529,9 +16103,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J5")
-				(pin "5")
-				(pinfunction "5_5")
+				(ref "J8")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "unspecified")
 			)
 			(node
@@ -13542,6 +16116,70 @@
 		)
 		(net
 			(code "38")
+			(name "/Project Architecture/Connectors/UOUT")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U14")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "/Project Architecture/Connectors/UREF")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U13")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
 			(name "/Project Architecture/Daisy Chain/COMH.CT")
 			(class "ISO,Default")
 			(node
@@ -13551,7 +16189,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "41")
 			(name "/Project Architecture/Daisy Chain/COMH_CT")
 			(class "DAISY,Default")
 			(node
@@ -13566,7 +16204,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "42")
 			(name "/Project Architecture/Daisy Chain/COMH_WN")
 			(class "DAISY,Default")
 			(node
@@ -13586,7 +16224,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "43")
 			(name "/Project Architecture/Daisy Chain/COMH_WP")
 			(class "DAISY,Default")
 			(node
@@ -13606,7 +16244,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "44")
 			(name "/Project Architecture/Daisy Chain/COML.CT")
 			(class "ISO,Default")
 			(node
@@ -13616,7 +16254,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "45")
 			(name "/Project Architecture/Daisy Chain/COML_CT")
 			(class "DAISY,Default")
 			(node
@@ -13631,7 +16269,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "46")
 			(name "/Project Architecture/Daisy Chain/COML_WN")
 			(class "DAISY,Default")
 			(node
@@ -13651,7 +16289,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "47")
 			(name "/Project Architecture/Daisy Chain/COML_WP")
 			(class "DAISY,Default")
 			(node
@@ -13671,7 +16309,83 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
+			(name "/Project Architecture/Inputs & Sensing/+IN_A")
+			(class "Default")
+			(node
+				(ref "R28")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U10")
+				(pin "3")
+				(pinfunction "+IN_A_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "49")
+			(name "/Project Architecture/Inputs & Sensing/+IN_B")
+			(class "Default")
+			(node
+				(ref "R29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U10")
+				(pin "5")
+				(pinfunction "+IN_B_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "50")
+			(name "/Project Architecture/Inputs & Sensing/OUT_A")
+			(class "Default")
+			(node
+				(ref "R30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U10")
+				(pin "1")
+				(pinfunction "OUT_A_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U10")
+				(pin "2")
+				(pinfunction "-IN_A_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "51")
+			(name "/Project Architecture/Inputs & Sensing/OUT_B")
+			(class "Default")
+			(node
+				(ref "R31")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U10")
+				(pin "6")
+				(pinfunction "-IN_B_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U10")
+				(pin "7")
+				(pinfunction "OUT_B_7")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "52")
 			(name "GND")
 			(class "GND,Default")
 			(node
@@ -13700,12 +16414,27 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C14")
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "C15")
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -13911,14 +16640,20 @@
 			)
 			(node
 				(ref "J5")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "unspecified")
-			)
-			(node
-				(ref "J5")
 				(pin "4")
 				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "2")
+				(pinfunction "2_2")
 				(pintype "unspecified")
 			)
 			(node
@@ -13953,15 +16688,41 @@
 				(pintype "unspecified")
 			)
 			(node
+				(ref "U10")
+				(pin "4")
+				(pinfunction "V-_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "U4")
 				(pin "3")
 				(pinfunction "GND_3")
 				(pintype "power_in")
-			)
-			(node
-				(ref "U5")
-				(pin "2")
-				(pintype "passive")
 			)
 			(node
 				(ref "U6")
@@ -13975,13 +16736,13 @@
 				(pintype "unspecified")
 			)
 			(node
-				(ref "U8")
+				(ref "U9")
 				(pin "2")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "48")
+			(code "53")
 			(name "Net-(D3-A)")
 			(class "Default")
 			(node
@@ -13997,7 +16758,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "54")
 			(name "Net-(D4-A)")
 			(class "Default")
 			(node
@@ -14013,7 +16774,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "55")
 			(name "Net-(D5-A)")
 			(class "Default")
 			(node
@@ -14030,7 +16791,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "56")
 			(name "Net-(D5-K)")
 			(class "Default")
 			(node
@@ -14046,7 +16807,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "57")
 			(name "Net-(D6-A)")
 			(class "Default")
 			(node
@@ -14063,7 +16824,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "58")
 			(name "Net-(D6-K)")
 			(class "Default")
 			(node
@@ -14079,7 +16840,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "59")
 			(name "Net-(D7-K)")
 			(class "Default")
 			(node
@@ -14100,7 +16861,49 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "60")
+			(name "Net-(J5-Pad1)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "61")
+			(name "Net-(U4-Y)")
+			(class "Default")
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "62")
 			(name "unconnected-(J3-Pad09)")
 			(class "Default")
 			(node
@@ -14111,7 +16914,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "63")
 			(name "unconnected-(J3-Pad10)")
 			(class "Default")
 			(node
@@ -14122,7 +16925,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "64")
 			(name "unconnected-(J3-Pad11)")
 			(class "Default")
 			(node
@@ -14133,7 +16936,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "65")
 			(name "unconnected-(J3-Pad12)")
 			(class "Default")
 			(node
@@ -14144,7 +16947,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "66")
 			(name "unconnected-(J3-Pad13)")
 			(class "Default")
 			(node
@@ -14155,7 +16958,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "67")
 			(name "unconnected-(J3-Pad29)")
 			(class "Default")
 			(node
@@ -14166,7 +16969,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "68")
 			(name "unconnected-(J3-Pad30)")
 			(class "Default")
 			(node
@@ -14177,51 +16980,7 @@
 			)
 		)
 		(net
-			(code "62")
-			(name "unconnected-(J4-Pad05)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "05")
-				(pinfunction "05_05")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "63")
-			(name "unconnected-(J4-Pad06)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "06")
-				(pinfunction "06_06")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "64")
-			(name "unconnected-(J4-Pad09)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "09")
-				(pinfunction "09_09")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "65")
-			(name "unconnected-(J4-Pad10)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "10")
-				(pinfunction "10_10")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "66")
+			(code "69")
 			(name "unconnected-(J4-Pad13)")
 			(class "Default")
 			(node
@@ -14232,7 +16991,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "70")
 			(name "unconnected-(J4-Pad14)")
 			(class "Default")
 			(node
@@ -14243,7 +17002,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "71")
 			(name "unconnected-(J4-Pad17)")
 			(class "Default")
 			(node
@@ -14254,7 +17013,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "72")
 			(name "unconnected-(J4-Pad18)")
 			(class "Default")
 			(node
@@ -14265,7 +17024,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "73")
 			(name "unconnected-(J4-Pad21)")
 			(class "Default")
 			(node
@@ -14276,7 +17035,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "74")
 			(name "unconnected-(J4-Pad22)")
 			(class "Default")
 			(node
@@ -14287,7 +17046,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "75")
 			(name "unconnected-(J4-Pad25)")
 			(class "Default")
 			(node
@@ -14298,7 +17057,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "76")
 			(name "unconnected-(J4-Pad26)")
 			(class "Default")
 			(node
