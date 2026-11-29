@@ -4020,7 +4020,7 @@
 		)
 		(uuid "d00dc719-b419-43db-b65c-8fc90fe3ce46")
 	)
-	(text_box "DESIGN NOTE: J3/J4 TIM PIN MAP (STM32G474)\n1. J3.14 PA6 SPI.nCS out | J3.15 PA7 SPI.RDY in | J3.16 PC5 FB.NFAULT in.\n2. J3.17 PB0 MCU_BMS_OK out (R17 pull-down) | J3.18 PB1 OCD in (low = overcurrent).\n3. J3.19 PB2 FB.BMS_OK in | J3.20 PC14 SDC_OK_N in (low = SDC closed; keep LSE off).\n4. J3.21/22/26 PC12/PC11/PC10 = SPI3 MOSI/MISO/SCLK (TIM pulls MOSI/MISO up).\n5. J4.1/2 PA0 BOARD_TEMP | J4.5/6 CURRENT_OUT | J4.9/10 CURRENT_REF.\n6. Unused mezzanine pins NC. J3.29 = PB8 = BOOT0: never pull up."
+	(text_box "DESIGN NOTE: J3/J4 TIM PIN MAP (STM32G474)\n1. J3.14 PA6 SPI.nCS out | J3.15 PA7 SPI.RDY in | J3.16 PC5 FB.NFAULT in.\n2. J3.17 PB0 MCU_BMS_OK out (R17 pull-down) | J3.18 PB1 OCD in (low = overcurrent).\n3. J3.19 PB2 FB.BMS_OK in | J3.20 PC14 SDC_OK_N in (low = SDC closed; keep LSE off).\n4. J3.21/22/26 PC12/PC11/PC10 = SPI3 MOSI/MISO/SCLK (TIM pulls MOSI/MISO up).\n5. J4.1/2 CURRENT_OUT | J4.5/6 CURRENT_REF | J4.9/10 BOARD_TEMP.\n6. Unused mezzanine pins NC. J3.29 = PB8 = BOOT0: never pull up."
 		(exclude_from_sim no)
 		(at 238.76 127 0)
 		(size 78.74 20.55)

@@ -4603,7 +4603,7 @@
 		)
 		(uuid "a7ca6966-7d6e-4a6e-8f2c-1314dbf5568c")
 	)
-	(text_box "DESIGN NOTE: MECHANICAL\n1. H1-H5 match the TIM hole pattern. Size spacers to the TFM-115-32 + TIM SFM-115-02 mated height.\n2. No holes in the isolation zone.\n3. Conformal coat everything except connectors, test points and mounting holes."
+	(text_box "DESIGN NOTE: MECHANICAL\n1. H1-H5 match the TIM hole pattern. Spacers R30-1611200 (12 mm) for the 11.81 mm TFM/SFM stack; M3 x 6 screws 50M030050P006.\n2. No holes in the isolation zone.\n3. Conformal coat everything except connectors, test points and mounting holes."
 		(exclude_from_sim no)
 		(at 175.26 88.28 0)
 		(size 76.2 18.4)

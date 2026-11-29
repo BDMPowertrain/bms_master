@@ -3399,7 +3399,7 @@
 		)
 		(uuid "d35104e3-4ec6-43eb-8b22-929b33b01fa9")
 	)
-	(text_box "CRITICAL: LOAD ONLY THE GATE SIDE\nR16/D4 and R18 must connect to U4.Y (BMS_OK_LOGIC), never after R15. After R15 the line sits at ~1.6 V, which LEDs and logic inputs can't read. TODO: still wired to BMS_OK."
+	(text_box "CRITICAL: LOAD ONLY THE GATE SIDE\nR16/D4 and R18 sit on BMS_OK_LOGIC (U4.Y). Never load BMS_OK after R15: it sits at ~1.6 V, which LEDs and logic inputs can't read."
 		(exclude_from_sim no)
 		(at 114.3 138.43 0)
 		(size 106.68 12.45)
