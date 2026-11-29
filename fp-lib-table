@@ -34,4 +34,5 @@
 	(lib (name "remote_0430450212") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/footprints/remote_0430450212.pretty/") (options "") (descr "Remote download"))
 	(lib (name "remote_0436500302") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/footprints/remote_0436500302.pretty/") (options "") (descr "Remote download"))
 	(lib (name "remote_opa2333aidgkr") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/footprints/remote_opa2333aidgkr.pretty/") (options "") (descr "Remote download"))
+	(lib (name "remote_tfm-115-32-s-d-a-k-tr") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/footprints/remote_tfm-115-32-s-d-a-k-tr.pretty/") (options "") (descr "Remote download"))
 )

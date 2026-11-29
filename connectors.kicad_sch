@@ -3099,7 +3099,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "remote_tfm-115-22-s-d-a-k-tr:TFM-115-22-S-D-A"
+		(symbol "remote_tfm-115-32-s-d-a-k-tr:TFM-115-22-S-D-A"
 			(pin_names
 				(offset 1.016)
 			)
@@ -3108,18 +3108,17 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 4.58 2.54 0)
+			(property "Reference" "J3"
+				(at 12.7 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Value" "TFM-115-22-S-D-A-K-TR"
+			(property "Value" "TFM-115-32-S-D-A-K-TR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3129,7 +3128,7 @@
 					)
 				)
 			)
-			(property "Footprint" "remote_tfm-115-22-s-d-a-k-tr:SAMTEC_TFM-115-22-S-D-A"
+			(property "Footprint" "remote_tfm-115-32-s-d-a-k-tr:SAMTEC_TFM-115-32-X-D-A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3209,7 +3208,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "TFM-115-22-S-D-A-K-TR"
+			(property "Manufacturer Part Number" "TFM-115-32-S-D-A-K-TR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3913,8 +3912,8 @@
 		(uuid "2b22e4ef-b107-4224-8bbd-fb56aacc9e46")
 	)
 	(rectangle
-		(start 99.06 109.22)
-		(end 193.04 144.78)
+		(start 99.06 106.68)
+		(end 193.04 142.24)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -3940,7 +3939,7 @@
 	)
 	(rectangle
 		(start 99.06 40.64)
-		(end 274.32 101.6)
+		(end 274.32 99.06)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -3995,7 +3994,7 @@
 	)
 	(text "BMS Comminication Connectors"
 		(exclude_from_sim no)
-		(at 99.06 109.22 0)
+		(at 99.06 106.68 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -4069,7 +4068,7 @@
 		(uuid "53611eb8-0787-472f-a242-66765689ce25")
 	)
 	(junction
-		(at 127 116.84)
+		(at 127 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "824a563c-96bc-4e29-b362-65eaad0ce6a8")
@@ -4365,7 +4364,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 124.46) (xy 111.76 121.92)
+			(xy 111.76 121.92) (xy 111.76 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4435,7 +4434,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 96.52) (xy 243.84 96.52)
+			(xy 218.44 93.98) (xy 243.84 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4605,7 +4604,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 121.92) (xy 177.8 121.92)
+			(xy 160.02 119.38) (xy 177.8 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4675,7 +4674,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 116.84) (xy 127 116.84)
+			(xy 111.76 114.3) (xy 127 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4865,7 +4864,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 116.84) (xy 177.8 116.84)
+			(xy 160.02 114.3) (xy 177.8 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5015,7 +5014,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 99.06) (xy 243.84 99.06)
+			(xy 218.44 96.52) (xy 243.84 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5045,7 +5044,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 93.98) (xy 243.84 93.98)
+			(xy 218.44 91.44) (xy 243.84 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5225,7 +5224,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 116.84) (xy 129.54 116.84)
+			(xy 127 114.3) (xy 129.54 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5295,7 +5294,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 134.62) (xy 127 137.16)
+			(xy 127 132.08) (xy 127 134.62)
 		)
 		(stroke
 			(width 0)
@@ -5395,7 +5394,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 121.92) (xy 129.54 121.92)
+			(xy 111.76 119.38) (xy 129.54 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5465,7 +5464,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 116.84) (xy 127 127)
+			(xy 127 114.3) (xy 127 124.46)
 		)
 		(stroke
 			(width 0)
@@ -10646,15 +10645,15 @@
 			"L9MBwJ/zf+tX5uYUoeBCAAAAAElFTkSuQmCC"
 		)
 	)
-	(label "CURRENT_REF"
-		(at 213.36 58.42 180)
+	(label "CURRENT_OUT"
+		(at 162.56 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "02590392-0996-4f6e-892e-12742f3aafb5")
+		(uuid "0133b9be-92a3-465b-ac84-2b8c80792673")
 	)
 	(label "FB.BMS_OK"
 		(at 104.14 71.12 0)
@@ -10787,7 +10786,7 @@
 		(uuid "1f399ed7-97ad-4403-8def-fa8d11606a61")
 	)
 	(label "BOARD_TEMP"
-		(at 218.44 93.98 0)
+		(at 218.44 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10826,16 +10825,6 @@
 		)
 		(uuid "2ebde5f1-d60f-4e57-ac4d-09edf0d4c941")
 	)
-	(label "CURRENT_OUT"
-		(at 162.56 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3139f43c-aba8-4467-bec9-e72177bf853e")
-	)
 	(label "GND"
 		(at 213.36 60.96 180)
 		(effects
@@ -10856,6 +10845,16 @@
 		)
 		(uuid "376db0a1-c210-48f2-9f79-85ffb7732700")
 	)
+	(label "CURRENT_REF"
+		(at 213.36 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "37902f39-9a72-4892-87ca-2a8581c06c50")
+	)
 	(label "GND"
 		(at 162.56 66.04 0)
 		(effects
@@ -10867,7 +10866,7 @@
 		(uuid "3a860f64-b811-412e-80f7-cf2ae28fd063")
 	)
 	(label "CURRENT_OUT"
-		(at 218.44 99.06 0)
+		(at 218.44 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10875,16 +10874,6 @@
 			(justify left bottom)
 		)
 		(uuid "3d79e65c-adf9-497d-94ab-2239e0189e64")
-	)
-	(label "CURRENT_REF"
-		(at 162.56 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4584a809-b363-400d-b3e8-00f58e2ca297")
 	)
 	(label "GND"
 		(at 213.36 55.88 180)
@@ -10926,6 +10915,16 @@
 		)
 		(uuid "487e81c8-4be3-4394-bdc9-05b7492ad578")
 	)
+	(label "CURRENT_REF"
+		(at 162.56 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c97890c-6074-4b8a-b71d-8531cbc0309e")
+	)
 	(label "GND"
 		(at 213.36 50.8 180)
 		(effects
@@ -10965,6 +10964,16 @@
 			(justify right bottom)
 		)
 		(uuid "641b8943-55b1-411a-bef1-12d1232c76b3")
+	)
+	(label "BOARD_TEMP"
+		(at 162.56 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "690cb7ac-fb46-4442-9322-ac079288ff99")
 	)
 	(label "SPI.MOSI"
 		(at 104.14 73.66 0)
@@ -11037,14 +11046,14 @@
 		(uuid "84f2bfda-bc45-4951-9c43-c94803dbdf1f")
 	)
 	(label "BOARD_TEMP"
-		(at 162.56 48.26 0)
+		(at 213.36 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "8b9db9c1-2c5c-489a-a875-ebc88d638f19")
+		(uuid "8c9201a7-0b3c-42d6-bdf3-33f000fe1d07")
 	)
 	(label "GND"
 		(at 213.36 81.28 180)
@@ -11067,7 +11076,7 @@
 		(uuid "901a8316-6218-4938-b442-11213f612567")
 	)
 	(label "CURRENT_REF"
-		(at 218.44 96.52 0)
+		(at 218.44 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11075,6 +11084,16 @@
 			(justify left bottom)
 		)
 		(uuid "9021d1e1-23d4-411f-822a-c3815c930695")
+	)
+	(label "CURRENT_OUT"
+		(at 213.36 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "937473f7-0ea2-41b1-93bb-43bfc261dae2")
 	)
 	(label "UC"
 		(at 58.42 119.38 0)
@@ -11136,16 +11155,6 @@
 		)
 		(uuid "a909339a-444d-4ee6-8ddc-d250a47296d0")
 	)
-	(label "BOARD_TEMP"
-		(at 213.36 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "aa78b8f6-e7ff-4721-9a38-63bb0d568f6e")
-	)
 	(label "SPI.SCLK"
 		(at 218.44 66.04 0)
 		(effects
@@ -11185,16 +11194,6 @@
 			(justify left bottom)
 		)
 		(uuid "b7e4dce1-8eb1-4b61-96b1-3a1f7a9d038a")
-	)
-	(label "CURRENT_OUT"
-		(at 213.36 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ba27564f-8af0-4428-8e7a-e61a3d2c4932")
 	)
 	(label "GND"
 		(at 104.14 78.74 0)
@@ -11301,7 +11300,7 @@
 	)
 	(hierarchical_label "CURRENT_REF"
 		(shape input)
-		(at 243.84 96.52 0)
+		(at 243.84 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11312,7 +11311,7 @@
 	)
 	(hierarchical_label "UREF"
 		(shape output)
-		(at 58.42 149.86 180)
+		(at 58.42 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11323,7 +11322,7 @@
 	)
 	(hierarchical_label "CURRENT_OUT"
 		(shape input)
-		(at 243.84 99.06 0)
+		(at 243.84 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11334,7 +11333,7 @@
 	)
 	(hierarchical_label "SDC_SENSE"
 		(shape output)
-		(at 160.02 121.92 180)
+		(at 160.02 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11345,7 +11344,7 @@
 	)
 	(hierarchical_label "BMS_OK"
 		(shape output)
-		(at 111.76 116.84 180)
+		(at 111.76 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11427,7 +11426,7 @@
 	)
 	(hierarchical_label "SDC_SENSE_RTN"
 		(shape output)
-		(at 160.02 116.84 180)
+		(at 160.02 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11438,7 +11437,7 @@
 	)
 	(hierarchical_label "UOUT"
 		(shape output)
-		(at 58.42 152.4 180)
+		(at 58.42 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11471,7 +11470,7 @@
 	)
 	(hierarchical_label "BOARD_TEMP"
 		(shape input)
-		(at 243.84 93.98 0)
+		(at 243.84 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12914,7 +12913,7 @@
 	)
 	(symbol
 		(lib_id "remote_esd9b5.0st5g:ESD9B5.0ST5G")
-		(at 127 127 270)
+		(at 127 124.46 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12924,7 +12923,7 @@
 		(dnp no)
 		(uuid "5dbaf9da-abde-47ec-8ad1-25cfa23de36e")
 		(property "Reference" "U15"
-			(at 121.92 132.08 90)
+			(at 121.92 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12935,7 +12934,7 @@
 			)
 		)
 		(property "Value" "ESD9B5.0ST5G"
-			(at 127 142.24 90)
+			(at 127 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12947,7 +12946,7 @@
 			)
 		)
 		(property "Footprint" "remote_esd9b3.3st5g:SODFL1006X40N"
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12958,7 +12957,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf"
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12969,7 +12968,7 @@
 			)
 		)
 		(property "Description" "Clamp Ipp Tvs Diode Surface Mount SOD-923"
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12980,7 +12979,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12992,7 +12991,7 @@
 			)
 		)
 		(property "PACKAGE" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13004,7 +13003,7 @@
 			)
 		)
 		(property "PRICE" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13016,7 +13015,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13028,7 +13027,7 @@
 			)
 		)
 		(property "AVAILABILITY" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13040,7 +13039,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13051,7 +13050,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "ESD9B5.0ST5G"
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13062,7 +13061,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13073,7 +13072,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13084,7 +13083,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13095,7 +13094,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13106,7 +13105,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13117,7 +13116,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13128,7 +13127,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13139,7 +13138,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13150,7 +13149,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13161,7 +13160,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 127 127 0)
+			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13181,337 +13180,6 @@
 			(project "bms_master"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def"
 					(reference "U15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "remote_tfm-115-22-s-d-a-k-tr:TFM-115-22-S-D-A")
-		(at 116.84 48.26 0)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "60afbe4e-0d29-452a-944c-a89e19e260c9")
-		(property "Reference" "J3"
-			(at 129.54 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TFM-115-22-S-D-A-K-TR"
-			(at 129.54 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "remote_tfm-115-22-s-d-a-k-tr:SAMTEC_TFM-115-22-S-D-A"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/tfm-1xx-xx-xxx-d-xxx-x-xx-mkt.pdf"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Surface Mount 30 position 0.050\" (1.27mm)"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" "R"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Samtec"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Manufacturer" "Samtec Inc."
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "TFM-115-22-S-D-A-K-TR"
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor Part Number" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mass (g)" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "RQjC (C/W)" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "RQjC_top (C/W)" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temp_max (C)" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temp_min (C)" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power Dissipation (W)" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rate" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SAP Code" ""
-			(at 116.84 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "25"
-			(uuid "208b9d7d-f1f5-43aa-b2bd-57a1146a5852")
-		)
-		(pin "26"
-			(uuid "c0853739-5374-4a47-8192-57672c926f2f")
-		)
-		(pin "27"
-			(uuid "7418b2cd-3cde-4be9-919d-b215d235c41d")
-		)
-		(pin "19"
-			(uuid "bdcf8942-8fbb-4460-bf11-1ef7d51af40c")
-		)
-		(pin "15"
-			(uuid "85010724-cbd1-49c3-af24-b48b50375337")
-		)
-		(pin "08"
-			(uuid "02215fb5-8aca-48c7-a609-d774f7616313")
-		)
-		(pin "10"
-			(uuid "960e32ae-9e7d-4bef-87fc-90b37ecaada8")
-		)
-		(pin "14"
-			(uuid "4ddd6e9d-5347-443b-88fd-076ca4f52e08")
-		)
-		(pin "06"
-			(uuid "5d3817e6-149f-48c6-8b6d-d131809f98cc")
-		)
-		(pin "20"
-			(uuid "809fb914-a1d4-4531-afaa-acb310203515")
-		)
-		(pin "12"
-			(uuid "b569f26a-9fd7-468d-8219-6c83e267cf12")
-		)
-		(pin "11"
-			(uuid "823a2035-928a-45bd-bc08-0ea9f21fed80")
-		)
-		(pin "16"
-			(uuid "3b50848b-36b7-4a2f-b6f3-165a02581c82")
-		)
-		(pin "03"
-			(uuid "b3f1da20-bc0a-4018-bf48-4fb11fea0237")
-		)
-		(pin "02"
-			(uuid "ce090a73-df41-4ecd-908c-9ad0787df644")
-		)
-		(pin "29"
-			(uuid "11a95c2b-3486-4d3b-9142-c7cc3063bae0")
-		)
-		(pin "01"
-			(uuid "6909d760-495a-49ec-9668-139bf55243d8")
-		)
-		(pin "22"
-			(uuid "9b41f007-9627-4fc8-b2af-a3791c5edddc")
-		)
-		(pin "13"
-			(uuid "1156490f-2200-4925-9998-4b3308f2ed28")
-		)
-		(pin "09"
-			(uuid "4fd00c64-6120-4d41-8935-5b0f763ce585")
-		)
-		(pin "18"
-			(uuid "8014f3be-743a-481b-98b0-a7f2c723feac")
-		)
-		(pin "04"
-			(uuid "6ea9f6b5-c5cf-4c22-9b16-fa81fbf18dca")
-		)
-		(pin "23"
-			(uuid "a13104b1-d180-4850-b371-fe500f1c1b06")
-		)
-		(pin "24"
-			(uuid "afb33894-a43d-409d-8364-cb97013a297b")
-		)
-		(pin "17"
-			(uuid "16660e50-7a4d-41be-b50a-f14978b0d815")
-		)
-		(pin "28"
-			(uuid "a65c85e0-75c4-4541-82af-db7b2f4fc76b")
-		)
-		(pin "07"
-			(uuid "aef6c35a-56a3-4634-9aac-550e6b964348")
-		)
-		(pin "30"
-			(uuid "583feb27-befa-4726-af01-6bfb5bdd7f96")
-		)
-		(pin "21"
-			(uuid "e13a9396-e4c6-4efb-ad5d-903673c8faf7")
-		)
-		(pin "05"
-			(uuid "d4acc8f2-543d-4541-b4c6-9a36e3a4a888")
-		)
-		(instances
-			(project "bms_master"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -14226,7 +13894,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 124.46 0)
+		(at 111.76 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14237,7 +13905,7 @@
 		(fields_autoplaced yes)
 		(uuid "86cdbe63-efbc-4c0b-8cf0-e32f6a782f0e")
 		(property "Reference" "#PWR022"
-			(at 111.76 130.81 0)
+			(at 111.76 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14248,7 +13916,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 129.54 0)
+			(at 111.76 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14258,7 +13926,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 124.46 0)
+			(at 111.76 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14269,7 +13937,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 124.46 0)
+			(at 111.76 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14280,7 +13948,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
-			(at 111.76 124.46 0)
+			(at 111.76 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14673,7 +14341,7 @@
 	)
 	(symbol
 		(lib_id "remote_0430450200:0430450200")
-		(at 177.8 116.84 0)
+		(at 177.8 114.3 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -14683,7 +14351,7 @@
 		(dnp no)
 		(uuid "9b76f402-605c-4f85-9ce3-88874e50a9f5")
 		(property "Reference" "J8"
-			(at 180.34 113.03 0)
+			(at 180.34 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14694,7 +14362,7 @@
 			)
 		)
 		(property "Value" "0430450200"
-			(at 180.34 125.73 0)
+			(at 180.34 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14705,7 +14373,7 @@
 			)
 		)
 		(property "Footprint" "remote_0430450200:CONN_SD-43045-001_02_MOL"
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14716,7 +14384,7 @@
 			)
 		)
 		(property "Datasheet" "https://tools.molex.com/pdm_docs/ps/PS-43045.pdf"
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14727,7 +14395,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole, Right Angle 2 position"
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14738,7 +14406,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14749,7 +14417,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0430450200"
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14760,7 +14428,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14771,7 +14439,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14782,7 +14450,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14793,7 +14461,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14804,7 +14472,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14815,7 +14483,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14826,7 +14494,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14837,7 +14505,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14848,7 +14516,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14859,7 +14527,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 177.8 116.84 0)
+			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15373,6 +15041,668 @@
 		)
 	)
 	(symbol
+		(lib_id "remote_tfm-115-32-s-d-a-k-tr:TFM-115-22-S-D-A")
+		(at 175.26 48.26 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a94b07bd-f9c9-4a4f-9e7a-40dc143d45c4")
+		(property "Reference" "J4"
+			(at 187.96 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TFM-115-32-S-D-A-K-TR"
+			(at 187.96 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "remote_tfm-115-32-s-d-a-k-tr:SAMTEC_TFM-115-32-X-D-A"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/tfm-1xx-xx-xxx-d-xxx-x-xx-mkt.pdf"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Surface Mount 30 position 0.050\" (1.27mm)"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTREV" "R"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Samtec"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer" "Samtec Inc."
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TFM-115-32-S-D-A-K-TR"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor Part Number" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mass (g)" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC (C/W)" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC_top (C/W)" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_max (C)" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_min (C)" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation (W)" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rate" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SAP Code" ""
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "03"
+			(uuid "a6e4d026-aec6-4afa-a08a-9cf0215d76f9")
+		)
+		(pin "04"
+			(uuid "deeb38c4-1c40-447a-a771-f97418b27518")
+		)
+		(pin "06"
+			(uuid "94e8971c-5dcb-4b0b-bc7a-7ca6d489e658")
+		)
+		(pin "01"
+			(uuid "9b7fd03e-565b-405e-b43b-6c94392f13a5")
+		)
+		(pin "05"
+			(uuid "09aa0a8f-0690-4e5a-9f97-764e25a9081b")
+		)
+		(pin "02"
+			(uuid "206cd805-2299-4054-a756-76d1b7b01abf")
+		)
+		(pin "22"
+			(uuid "7bffbbaa-671d-45f0-b00c-9d10d8bcd470")
+		)
+		(pin "20"
+			(uuid "b3e1ea51-b754-472b-97c2-0164af90c0b2")
+		)
+		(pin "14"
+			(uuid "58ac49a5-6134-4f6e-b03e-39c544264cd4")
+		)
+		(pin "11"
+			(uuid "7a1e2cb6-db6f-44df-a341-4c36902bbc2c")
+		)
+		(pin "16"
+			(uuid "821e247c-aa05-4507-a076-4ee256c02e61")
+		)
+		(pin "19"
+			(uuid "6ad3a5cf-30cb-4f64-9e90-6c69974ed634")
+		)
+		(pin "23"
+			(uuid "26e2253a-df30-4488-8a09-d46f60f9e657")
+		)
+		(pin "07"
+			(uuid "d04d67e7-e677-4913-ae85-9b4af8331d3d")
+		)
+		(pin "21"
+			(uuid "922881d7-18dd-4a1f-9858-16684f79bc7e")
+		)
+		(pin "08"
+			(uuid "72a090b6-5bf1-400a-adfc-730eb2cb8402")
+		)
+		(pin "13"
+			(uuid "28a017db-87fa-4ce2-8649-2b04d326c646")
+		)
+		(pin "09"
+			(uuid "32e57911-fbdc-4b84-a881-ce989077178f")
+		)
+		(pin "18"
+			(uuid "4b5ade83-abe6-457c-964c-47b7fdd40fd5")
+		)
+		(pin "15"
+			(uuid "f849b040-88bb-4f91-93c9-65b43b4b1dbe")
+		)
+		(pin "24"
+			(uuid "74158ba6-8de4-4db0-ba0b-02a7299f30e3")
+		)
+		(pin "25"
+			(uuid "af8ba1c8-3467-48e1-a43c-684792897d08")
+		)
+		(pin "12"
+			(uuid "aee14905-da1e-4609-9f65-458493ff177e")
+		)
+		(pin "17"
+			(uuid "5fc173f9-96cc-4d9c-b5c2-fc933e1051bf")
+		)
+		(pin "10"
+			(uuid "5ce8fd1b-b16b-4580-85a8-bb2b5f761cae")
+		)
+		(pin "30"
+			(uuid "f2287c6d-f492-4afa-bb89-43e16f373d96")
+		)
+		(pin "27"
+			(uuid "8e6f2b3b-d3e2-4b4c-8c51-bc1e63635042")
+		)
+		(pin "28"
+			(uuid "8ef92664-c883-4b39-9f08-8ea77521b6ba")
+		)
+		(pin "26"
+			(uuid "62bb51e1-ebea-42ac-818a-067bfac6b193")
+		)
+		(pin "29"
+			(uuid "20f2ad11-852c-48d0-9eed-8fd976c06379")
+		)
+		(instances
+			(project "bms_master"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "remote_tfm-115-32-s-d-a-k-tr:TFM-115-22-S-D-A")
+		(at 116.84 48.26 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9e7437b-1778-4f87-9fa5-afa4129dab3d")
+		(property "Reference" "J3"
+			(at 129.54 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TFM-115-32-S-D-A-K-TR"
+			(at 129.54 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "remote_tfm-115-32-s-d-a-k-tr:SAMTEC_TFM-115-32-X-D-A"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/tfm-1xx-xx-xxx-d-xxx-x-xx-mkt.pdf"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Surface Mount 30 position 0.050\" (1.27mm)"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTREV" "R"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Samtec"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer" "Samtec Inc."
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TFM-115-32-S-D-A-K-TR"
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor Part Number" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mass (g)" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC (C/W)" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC_top (C/W)" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_max (C)" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_min (C)" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation (W)" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rate" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SAP Code" ""
+			(at 116.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "03"
+			(uuid "b257094e-e1ac-4484-bc53-da44ea0cf28b")
+		)
+		(pin "04"
+			(uuid "e8b05047-ac3c-4979-b9b1-936808a6d8ac")
+		)
+		(pin "06"
+			(uuid "91703a9e-c02c-4c03-bde1-433dee19c78f")
+		)
+		(pin "01"
+			(uuid "ead8bcc4-972b-4a2d-9b5c-be94073b76be")
+		)
+		(pin "05"
+			(uuid "a0431ae0-2046-4b52-8cb7-fd1009167b3b")
+		)
+		(pin "02"
+			(uuid "2104d77f-5f50-4bd9-9ea7-40bbf50ca502")
+		)
+		(pin "22"
+			(uuid "52ba9a9e-0603-4a39-b54e-0f8093a4a4b1")
+		)
+		(pin "20"
+			(uuid "277e01b4-e5c5-401c-9a36-cbe19f1c86a4")
+		)
+		(pin "14"
+			(uuid "adfcfdc3-0ad8-4f35-8058-371f56f04d5b")
+		)
+		(pin "11"
+			(uuid "8191ad0a-9de6-4669-a8a5-fee4b1a45d56")
+		)
+		(pin "16"
+			(uuid "eca09317-b2a2-4924-92fa-cd448895472d")
+		)
+		(pin "19"
+			(uuid "595f9b41-372e-49ab-882a-b233eecffb53")
+		)
+		(pin "23"
+			(uuid "38298de8-a2f6-4b3a-9a10-21b46c341de4")
+		)
+		(pin "07"
+			(uuid "23f50c2b-fb11-4a0d-86fa-c5854cdfe5fe")
+		)
+		(pin "21"
+			(uuid "c2b2b4cb-4dee-4d89-a2f2-474072f1f2bd")
+		)
+		(pin "08"
+			(uuid "2bb65375-1ddd-4376-be78-56618536850c")
+		)
+		(pin "13"
+			(uuid "726bbea7-3fb4-45e3-8bc4-5a190e27b552")
+		)
+		(pin "09"
+			(uuid "02ae6c93-fd23-427b-b341-bb611b88d171")
+		)
+		(pin "18"
+			(uuid "dfa30042-9e14-450b-883a-463f118c9e1a")
+		)
+		(pin "15"
+			(uuid "b5974e81-d42c-4b6b-b9d1-da59cd963168")
+		)
+		(pin "24"
+			(uuid "7ffcf858-4504-4dd8-afac-63f29a89d0e3")
+		)
+		(pin "25"
+			(uuid "2e930de4-e208-4096-a847-3d564474db84")
+		)
+		(pin "12"
+			(uuid "c87a9abb-a4f9-4b7c-8a07-ee431cca1c9d")
+		)
+		(pin "17"
+			(uuid "1082780e-8af5-4e81-b979-6e902d44f8c2")
+		)
+		(pin "10"
+			(uuid "2112626c-aea0-4da0-b2f7-9966db413717")
+		)
+		(pin "30"
+			(uuid "40279bda-57a8-4e6e-993d-0dbd983b7ee9")
+		)
+		(pin "27"
+			(uuid "38046249-9c6b-4084-a9a7-0be5b6b0db14")
+		)
+		(pin "28"
+			(uuid "75568056-4492-4bca-937c-d18aca11c3b7")
+		)
+		(pin "26"
+			(uuid "0c0acfb2-1da7-4f96-aeda-6d295d1fbb94")
+		)
+		(pin "29"
+			(uuid "2f64f361-aae9-4a72-9211-dd04fb17d193")
+		)
+		(instances
+			(project "bms_master"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "remote_esd9b5.0st5g:ESD9B5.0ST5G")
 		(at 68.58 124.46 270)
 		(unit 1)
@@ -15804,7 +16134,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 137.16 0)
+		(at 127 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15815,7 +16145,7 @@
 		(fields_autoplaced yes)
 		(uuid "d7802597-8399-4917-a441-79216b18f42a")
 		(property "Reference" "#PWR074"
-			(at 127 143.51 0)
+			(at 127 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15826,7 +16156,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 142.24 0)
+			(at 127 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15836,7 +16166,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 137.16 0)
+			(at 127 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15847,7 +16177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 137.16 0)
+			(at 127 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15858,7 +16188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
-			(at 127 137.16 0)
+			(at 127 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15953,337 +16283,6 @@
 			(project "bms_master"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def"
 					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "remote_tfm-115-22-s-d-a-k-tr:TFM-115-22-S-D-A")
-		(at 175.26 48.26 0)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed173bc7-33f5-4c31-90ac-fb09c09c6ff4")
-		(property "Reference" "J4"
-			(at 187.96 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TFM-115-22-S-D-A-K-TR"
-			(at 187.96 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "remote_tfm-115-22-s-d-a-k-tr:SAMTEC_TFM-115-22-S-D-A"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/tfm-1xx-xx-xxx-d-xxx-x-xx-mkt.pdf"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Surface Mount 30 position 0.050\" (1.27mm)"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" "R"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Samtec"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Manufacturer" "Samtec Inc."
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "TFM-115-22-S-D-A-K-TR"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor Part Number" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mass (g)" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "RQjC (C/W)" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "RQjC_top (C/W)" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temp_max (C)" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temp_min (C)" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power Dissipation (W)" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rate" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SAP Code" ""
-			(at 175.26 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "25"
-			(uuid "2411d26a-080c-43f3-9843-e617c3a348b2")
-		)
-		(pin "26"
-			(uuid "ee6dbc8f-e958-4ebf-a8e3-8a6b7a5a1f2e")
-		)
-		(pin "27"
-			(uuid "52d47af4-9057-474d-a3ef-44f6c2e38bfc")
-		)
-		(pin "19"
-			(uuid "98380e70-1b6b-4b1b-8d05-a09044292da6")
-		)
-		(pin "15"
-			(uuid "00b951e9-5d75-442f-92c6-70bddb655953")
-		)
-		(pin "08"
-			(uuid "551137d6-7c6e-490b-a275-80a1ba04a454")
-		)
-		(pin "10"
-			(uuid "bf2f7f01-cce9-4d92-9f87-7efdb18733d6")
-		)
-		(pin "14"
-			(uuid "5f0be7e4-1798-42b1-8926-24452dcff012")
-		)
-		(pin "06"
-			(uuid "8f111ce8-959b-42ed-842f-f320cf05f9a2")
-		)
-		(pin "20"
-			(uuid "d109a87a-7a14-434e-8cc7-1390d2c5743e")
-		)
-		(pin "12"
-			(uuid "eca4a3d2-96ce-44a1-8fbc-0b415d4e4d35")
-		)
-		(pin "11"
-			(uuid "24191ecf-98e7-434d-a811-38b85fabb0b8")
-		)
-		(pin "16"
-			(uuid "a33b5fb5-b198-48fc-9808-1a446a6bbe10")
-		)
-		(pin "03"
-			(uuid "ee94dcbb-dabb-49f9-85a3-0c844fcdb8c5")
-		)
-		(pin "02"
-			(uuid "7cdb2e94-a5d2-4d4c-bb28-0afb12d255c5")
-		)
-		(pin "29"
-			(uuid "6b41ea46-fd1c-45bf-87c4-625aed8e96e3")
-		)
-		(pin "01"
-			(uuid "628d97da-6a91-42d3-8386-2d26db131b96")
-		)
-		(pin "22"
-			(uuid "6322cb58-d20f-44b5-bee9-1cc87a44b5ef")
-		)
-		(pin "13"
-			(uuid "73e33055-1e31-4c5c-93ef-746dc90f33ef")
-		)
-		(pin "09"
-			(uuid "4177e481-5225-4ad7-a3aa-54f0560c2bdd")
-		)
-		(pin "18"
-			(uuid "c592b54a-26f8-4d45-80c8-7044b96abf7c")
-		)
-		(pin "04"
-			(uuid "758826db-5039-401c-82ba-74e0b5866d1b")
-		)
-		(pin "23"
-			(uuid "f8b3d1da-8ffd-4a29-bdb7-0c90ce8bda47")
-		)
-		(pin "24"
-			(uuid "f4dc6e9d-d02b-403b-ac3f-3991ca38130d")
-		)
-		(pin "17"
-			(uuid "0cd7fa66-10e0-4493-9881-f592d2cbb220")
-		)
-		(pin "28"
-			(uuid "619d7ce5-128b-434f-8ca3-5a68754970a4")
-		)
-		(pin "07"
-			(uuid "e135733a-39cc-47ba-b374-d8ec6aedeebd")
-		)
-		(pin "30"
-			(uuid "0953aba5-8de7-44ea-88e3-023821b857ca")
-		)
-		(pin "21"
-			(uuid "58fdfd6d-fbed-4b7d-9d09-0221e0901c0e")
-		)
-		(pin "05"
-			(uuid "a06a10a6-43dd-4ac1-ae31-d731902f8365")
-		)
-		(instances
-			(project "bms_master"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/956c8333-ae07-4fed-a498-85b19a919def"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -16446,7 +16445,7 @@
 	)
 	(symbol
 		(lib_id "remote_0436500200:0436500200")
-		(at 129.54 116.84 0)
+		(at 129.54 114.3 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -16456,7 +16455,7 @@
 		(dnp no)
 		(uuid "f897c542-c58b-4df0-84b8-acf0d7be1255")
 		(property "Reference" "J7"
-			(at 132.08 113.03 0)
+			(at 132.08 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16467,7 +16466,7 @@
 			)
 		)
 		(property "Value" "0436500200"
-			(at 132.08 125.73 0)
+			(at 132.08 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16478,7 +16477,7 @@
 			)
 		)
 		(property "Footprint" "remote_0436500200:CONN_SD-43650-001_02_MOL"
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16489,7 +16488,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500200_sd.pdf?inline"
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16500,7 +16499,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole, Right Angle 2 position 0.118\" (3.00mm)"
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16511,7 +16510,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16522,7 +16521,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0436500200"
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16533,7 +16532,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16544,7 +16543,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16555,7 +16554,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16566,7 +16565,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16577,7 +16576,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16588,7 +16587,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16599,7 +16598,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16610,7 +16609,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16621,7 +16620,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16632,7 +16631,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 129.54 116.84 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
