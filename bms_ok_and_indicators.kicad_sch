@@ -3399,77 +3399,6 @@
 		)
 		(uuid "d35104e3-4ec6-43eb-8b22-929b33b01fa9")
 	)
-	(text_box "[${#}] ${TITLE}"
-		(exclude_from_sim no)
-		(at 115.57 16.1976 0)
-		(size 207.01 24.4424)
-		(margins 5.9999 5.9999 5.9999 5.9999)
-		(stroke
-			(width -0.0001)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(face "Times New Roman")
-				(size 8 8)
-				(thickness 1.2)
-				(bold yes)
-				(color 162 22 34 1)
-			)
-		)
-		(uuid "2e0c6f9b-52ab-45f2-bdd4-12ab0e689103")
-	)
-	(text_box "DESIGN NOTE: BMS_OK LOGIC\n1. BMS_OK = NFAULT AND MCU_BMS_OK. Either low -> BMS_OK ~0 V -> SC-board relay opens.\n2. MCU_BMS_OK high only after a fresh valid stack read; R17 holds it low in reset.\n3. Loss of 3V3: U4 output off (Ioff) -> BMS_OK low.\n4. R15 330 ohm + 330 ohm SC-board termination = ~1.6 V / ~5 mA when OK; also limits shorts.\n5. R18/R19 10k readbacks: a bad MCU pin can't force a safety net.\n6. LEDs: D3 3V3, D4 BMS OK, D5 BMS fault, D6 NFAULT. Diagnostic only."
-		(exclude_from_sim no)
-		(at 33.02 97.79 0)
-		(size 76.2 27.0)
-		(margins 2 2 2 2)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "113b1a4f-f6cd-41ed-98cc-fd67a6c43947")
-	)
-	(text_box "LAYOUT NOTE:\n1. C11 at U4, C12 at U6.\n2. R15 and U15 next to J7.\n3. D3-D6 on a visible edge; silk 3V3 / OK / FAULT / NFAULT."
-		(exclude_from_sim no)
-		(at 33.02 128.6 0)
-		(size 76.2 14.6)
-		(margins 2.25 2.25 2.25 2.25)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(thickness 0.4)
-				(bold yes)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "de375fff-8b2b-46d8-a3db-06d58c446e89")
-	)
 	(text_box "CRITICAL: LOAD ONLY THE GATE SIDE\nR16/D4 and R18 must connect to U4.Y (BMS_OK_LOGIC), never after R15. After R15 the line sits at ~1.6 V, which LEDs and logic inputs can't read. TODO: still wired to BMS_OK."
 		(exclude_from_sim no)
 		(at 114.3 138.43 0)
@@ -3495,6 +3424,52 @@
 		)
 		(uuid "061bcda1-e616-45cc-895f-b0172fdf6dd2")
 	)
+	(text_box "DESIGN NOTE: BMS_OK LOGIC\n1. BMS_OK = NFAULT AND MCU_BMS_OK. Either low -> BMS_OK ~0 V -> SC-board relay opens.\n2. MCU_BMS_OK high only after a fresh valid stack read; R17 holds it low in reset.\n3. Loss of 3V3: U4 output off (Ioff) -> BMS_OK low.\n4. R15 330 ohm + 330 ohm SC-board termination = ~1.6 V / ~5 mA when OK; also limits shorts.\n5. R18/R19 10k readbacks: a bad MCU pin can't force a safety net.\n6. LEDs: D3 3V3, D4 BMS OK, D5 BMS fault, D6 NFAULT. Diagnostic only."
+		(exclude_from_sim no)
+		(at 33.02 97.79 0)
+		(size 76.2 27)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "113b1a4f-f6cd-41ed-98cc-fd67a6c43947")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 115.57 16.1976 0)
+		(size 207.01 24.4424)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "2e0c6f9b-52ab-45f2-bdd4-12ab0e689103")
+	)
 	(text_box "FIRMWARE NOTE: SUPERVISION\n1. No external watchdog: STM32 IWDG in hardware mode, window mode, frozen on debug halt.\n2. Kick the IWDG and refresh MCU_BMS_OK only from the main health loop after a good read."
 		(exclude_from_sim no)
 		(at 114.3 154.69 0)
@@ -3517,6 +3492,31 @@
 			(justify left top)
 		)
 		(uuid "aa7320f9-42d5-4fdc-aa95-26fe7b0f47bc")
+	)
+	(text_box "LAYOUT NOTE:\n1. C11 at U4, C12 at U6.\n2. R15 and U15 next to J7.\n3. D3-D6 on a visible edge; silk 3V3 / OK / FAULT / NFAULT."
+		(exclude_from_sim no)
+		(at 33.02 128.6 0)
+		(size 76.2 14.6)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.4)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "de375fff-8b2b-46d8-a3db-06d58c446e89")
 	)
 	(junction
 		(at 304.8 149.86)

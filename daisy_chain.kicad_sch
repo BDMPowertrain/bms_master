@@ -2919,7 +2919,7 @@
 	)
 	(text_box "DESIGN NOTE: DAISY CHAIN FRONT END (SLUSDS1A FIG 8-1)\n1. Per port: 1k across the pair, 100 pF to GND on each line, 49.9 ohm series, PESD5V0U2BT TVS, 100 pF centre-tap cap.\n2. U2/U3 SM91502ALA-E, same part as every slave. Cable-side centre tap NC.\n3. Ring: U1 COMH -> U2 -> J1 -> slave 1 ... slave 16 -> J2 -> U3 -> U1 COML.\n4. Polarity kept P->P, N->N through both transformers."
 		(exclude_from_sim no)
-		(at 55.88 132.08 0)
+		(at 55.88 127.65 0)
 		(size 76.2 18.4)
 		(margins 2 2 2 2)
 		(stroke
@@ -2942,8 +2942,8 @@
 	)
 	(text_box "LAYOUT NOTE:\n1. COM pairs short, same layer, length matched, no vias.\n2. 1k / 100 pF / 49.9 ohm next to U1 pins 10-13.\n3. No copper on any layer under U2/U3 or between their cable side and J1/J2.\n4. U2/U3 at the board edge next to J1/J2."
 		(exclude_from_sim no)
-		(at 55.88 154.29 0)
-		(size 76.2 18.9)
+		(at 55.88 149.86 0)
+		(size 76.2 15.89)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1)
@@ -2967,8 +2967,8 @@
 	)
 	(text_box "CAUTION: ISOLATION (FSAE 2027 EV.7.5)\n1. GLV board. U2/U3 are the TS/GLV barrier (EV.7.5.1).\n2. 537.6 V -> 300-600 V row: 3.0 mm clearance, 4.0 mm creepage coated, 20 mm uncoated (EV.7.5.7).\n3. Applies on and between layers; no vias, holes or pours in the zone.\n4. Mark the zone on top and bottom silk (EV.7.5.6). Keep a spare coated board for tech (EV.7.5.8)."
 		(exclude_from_sim no)
-		(at 137.16 172.72 0)
-		(size 106.68 16.25)
+		(at 55.88 170.83 0)
+		(size 86.36 16.25)
 		(margins 2 2 2 2)
 		(stroke
 			(width 1)
