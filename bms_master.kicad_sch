@@ -1165,7 +1165,7 @@
 		)
 		(uuid "c7960137-7711-4ffe-94cf-8be0bcb30b2c")
 	)
-	(text "Comment"
+	(text "BQ79600 bridge to 16x BQ79616 slaves (128S). Conformal coat required."
 		(exclude_from_sim no)
 		(at 222.25 177.8 0)
 		(effects

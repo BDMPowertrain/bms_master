@@ -4308,6 +4308,29 @@
 		)
 		(uuid "3bfba0c3-bfb4-4b70-9693-9d2920fb9e10")
 	)
+	(text_box "DESIGN NOTE: MECHANICAL\n1. H1-H5 match the TIM hole pattern. Size spacers to the TFM-115-32 + TIM SFM-115-02 mated height.\n2. No holes in the isolation zone.\n3. Conformal coat everything except connectors, test points and mounting holes."
+		(exclude_from_sim no)
+		(at 157.48 57.15 0)
+		(size 76.2 18.4)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "1356b021-c501-4b88-8b4d-7c871cb99f1d")
+	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
 		(at 101.6 15.24 0)

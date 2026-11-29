@@ -544,6 +544,29 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "DESIGN NOTE: SHEET MAP\n1. Connectors: J3/J4 to TIM, J1/J2 daisy chain, J5/J6 current sensor, J7 BMS_OK, J8 SDC sense.\n2. Com. Chip: BQ79600 bridge, SPI pulls, NFAULT pull-up.\n3. Daisy Chain: COMH/COML front end + isolation transformers.\n4. BMS_OK & Indicators: 2-input AND, R15 output, readbacks, LEDs.\n5. Inputs & Sensing: SDC sense opto, current-sensor buffer, board NTC.\n6. +5V reaches every sheet but nothing on this board uses it."
+		(exclude_from_sim no)
+		(at 15.24 147.32 0)
+		(size 80.01 22.7)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "cae0d314-8bf2-48f7-8a84-e4464e8aab57")
+	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
 		(at 80.01 20.32 0)
