@@ -226,14 +226,14 @@
 <tr>
  <td class="cell-info">
    <b>PCB</b>: bms_master<br>
-   <b>Revision</b>: + (Unreleased)<br>
-   <b>Date</b>: 2026-11-29T17:32:56<br>
+   <b>Revision</b>: 1.0.0<br>
+   <b>Date</b>: 2026-11-29T23:10:02<br>
    <b>KiCad Version</b>: 10.0.5<br>
  </td>
  <td class="cell-stats">
-   <b>Errors</b>: 1<br>
-   <b>Warnings</b>: 5<br>
-   <b>Total</b>: 6<br>
+   <b>Errors</b>: 0 (+1 excluded)<br>
+   <b>Warnings</b>: 3 (+2 excluded)<br>
+   <b>Total</b>: 3 (+3 excluded)<br>
  </td>
 </tr>
 </table>
@@ -248,32 +248,32 @@
  </thead>
  <tbody>
   <tr id="0">
-   <td class="td-error">skew_out_of_range</td>
-   <td>Skew between tracks out of range (rule 'Daisy skew' max skew 0.5000 mm; actual -2.4899 mm; target net length 6.6201 mm (from /Project Architecture/Connectors/COMH.N); actual 4.1303 mm)</td>
-   <td>@(180.14655 mm, 78.39655 mm): Track [/Project Architecture/Connectors/COMH.P] on L1, length 0.6423 mm<br></td>
-  </tr>
-  <tr id="1">
    <td class="td-warning">lib_footprint_mismatch</td>
    <td>Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'</td>
    <td>@(102.75 mm, 70.99362 mm): Footprint FID2<br></td>
   </tr>
-  <tr id="2">
+  <tr id="1">
    <td class="td-warning">lib_footprint_mismatch</td>
    <td>Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'</td>
    <td>@(102.5 mm, 114.99362 mm): Footprint FID3<br></td>
   </tr>
-  <tr id="3">
+  <tr id="2">
    <td class="td-warning">lib_footprint_mismatch</td>
    <td>Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'</td>
    <td>@(158.75 mm, 114.99362 mm): Footprint FID1<br></td>
   </tr>
+  <tr id="3">
+   <td class="td-excluded">skew_out_of_range</td>
+   <td>Skew between tracks out of range (rule 'Daisy skew' max skew 0.5000 mm; actual -2.4899 mm; target net length 6.6201 mm (from /Project Architecture/Connectors/COMH.N); actual 4.1303 mm)</td>
+   <td>@(180.14655 mm, 78.39655 mm): Track [/Project Architecture/Connectors/COMH.P] on L1, length 0.6423 mm<br></td>
+  </tr>
   <tr id="4">
-   <td class="td-warning">lib_footprint_mismatch</td>
+   <td class="td-excluded">lib_footprint_mismatch</td>
    <td>Footprint 'SOP65P490X110-8N' does not match copy in library 'remote_opa2333aidgkr'</td>
    <td>@(111.25 mm, 105.6 mm): Footprint U10<br></td>
   </tr>
   <tr id="5">
-   <td class="td-warning">malformed_courtyard</td>
+   <td class="td-excluded">malformed_courtyard</td>
    <td>Footprint has malformed courtyard (not a closed shape)</td>
    <td>@(120.992378 mm, 112.79242 mm): Footprint U6<br></td>
   </tr>

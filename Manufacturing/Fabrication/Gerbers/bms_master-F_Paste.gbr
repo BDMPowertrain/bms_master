@@ -1,6 +1,6 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1*%
 %TF.CreationDate,Date%
-%TF.ProjectId,bms_master,626d735f-6d61-4737-9465-722e6b696361,+ (Unreleased)*%
+%TF.ProjectId,bms_master,626d735f-6d61-4737-9465-722e6b696361,1.0.0*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Paste,Top*%
 %TF.FilePolarity,Positive*%
@@ -293,8 +293,8 @@ X162518599Y-78543619D03*
 %TD*%
 D13*
 %TO.C,R18*%
-X117578584Y-91750000D03*
-X118598584Y-91750000D03*
+X120490000Y-91750000D03*
+X121510000Y-91750000D03*
 %TD*%
 D19*
 %TO.C,C3*%
