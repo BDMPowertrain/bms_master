@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "406a8a33-9486-4820-ad86-d86e91a2b9d3")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "Connectors")
 		(date "2026-10-20")
@@ -4022,7 +4022,7 @@
 	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
-		(at 101.6 17.78 0)
+		(at 161.74 17.78 0)
 		(size 96.52 12.7)
 		(margins 5.9999 5.9999 5.9999 5.9999)
 		(stroke
@@ -4042,6 +4042,98 @@
 			)
 		)
 		(uuid "95c0ffc1-59bb-4d55-bab5-e250405cbbc9")
+	)
+	(text_box "DESIGN NOTE: J3/J4 TIM PIN MAP (STM32G474)\n1. J3.14 PA6 SPI.nCS out | J3.15 PA7 SPI.RDY in | J3.16 PC5 FB.NFAULT in.\n2. J3.17 PB0 MCU_BMS_OK out (R17 pull-down) | J3.18 PB1 OCD in (low = overcurrent).\n3. J3.19 PB2 FB.BMS_OK in | J3.20 PC14 SDC_OK_N in (low = SDC closed; keep LSE off).\n4. J3.21/22/26 PC12/PC11/PC10 = SPI3 MOSI/MISO/SCLK (TIM pulls MOSI/MISO up).\n5. J4.1/2 PA0 BOARD_TEMP | J4.5/6 CURRENT_OUT | J4.9/10 CURRENT_REF.\n6. Unused mezzanine pins NC. J3.29 = PB8 = BOOT0: never pull up."
+		(exclude_from_sim no)
+		(at 281.94 40.64 0)
+		(size 127.0 20.55)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0e840a55-c32a-4495-951b-e18afb374d6f")
+	)
+	(text_box "DESIGN NOTE: HARNESS CONNECTORS (MICRO-FIT 3.0)\n1. J1 43045 dual-row = COMH, up to slave 1 COML. J2 43650 single-row = COML, back from slave 16 COMH. Pin 1 = N on both, same as the slaves.\n2. J7 BMS_OK: 1 = BMS_OK, 2 = GND, U15 ESD at pin 1. J8 SDC sense: 1 = RTN, 2 = SENSE.\n3. J5 current sensor: 1 OCD, 2 UREF, 3 UOUT, 4 GND, 5 UC (+3V3). J6 passes UREF/UOUT/GND on, unbuffered.\n4. Daisy cable: twisted pair, insulation rated >= max TS voltage (EV.5.2.1)."
+		(exclude_from_sim no)
+		(at 281.94 65.0 0)
+		(size 127.0 18.4)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "928fddcb-986e-42e3-90d7-fd49e3f9a999")
+	)
+	(text_box "CAUTION: SAME HOUSINGS\nJ7 = J2 (43650-0200) and J8 = J1 (43045-0200), so a harness can go on the wrong header. Label harnesses and silk, or change one pair's housing or pin count."
+		(exclude_from_sim no)
+		(at 281.94 87.21 0)
+		(size 127.0 11.95)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 250 236 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "bf5952cd-a0d7-4a83-9a76-8ce56c96743f")
+	)
+	(text_box "CAUTION: CURRENT SENSOR\n1. UC is +3V3: the sensor must be a 3.3 V part (UREF ~1.65 V, UOUT within 0-3.3 V).\n2. Whatever plugs into J6 loads the sensor output directly; keep that input high-impedance."
+		(exclude_from_sim no)
+		(at 281.94 102.97 0)
+		(size 127.0 11.95)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 250 236 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b610ea0e-fc63-4254-a2d9-680e6d2391b0")
 	)
 	(junction
 		(at 71.12 109.22)

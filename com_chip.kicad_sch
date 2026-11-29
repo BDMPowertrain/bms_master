@@ -2722,6 +2722,77 @@
 		)
 		(uuid "05ffac40-2431-4528-9a3e-d986dad71083")
 	)
+	(text_box "DESIGN NOTE: BQ79600-Q1 SETUP (SLUSDS1A)\n1. BAT = 12 V via R1 10 ohm + C2 0.1 uF/50 V. INH tied to BAT (no reverse wake).\n2. VIO = 3V3. DVDD C1 / CVDD C4 = 220 nF, no external loads.\n3. SPI pulls: R7 SCLK down, R3 nCS up, R4 RDY up. R5/R6 DNP (TIM pulls MOSI/MISO).\n4. RDY high at wake selects SPI; afterwards it is the SPI_RDY output.\n5. NFAULT open-drain, R2 100k to 3V3. Reads HIGH while the chip is in SHUTDOWN."
+		(exclude_from_sim no)
+		(at 12.7 135.89 0)
+		(size 83.82 18.4)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "85056794-6533-46e8-8dd6-596b9667a22e")
+	)
+	(text_box "LAYOUT NOTE:\n1. C1-C4 tight to their pins, own GND via each; C2 at BAT.\n2. U1 near J3 pins 14-26; SPI traces short and straight."
+		(exclude_from_sim no)
+		(at 12.7 158.1 0)
+		(size 83.82 12.45)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.4)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "244f8f3e-a3da-430a-980c-f002f5066442")
+	)
+	(text_box "FIRMWARE NOTE: SPI / WAKE\n1. Mode 0, 2-6 MHz. MOSI idles high; hold nCS low for a whole frame.\n2. Wait for RDY high before each transfer; never raise nCS while RDY is low.\n3. WAKE ping = nCS + MOSI low 2.5-3 ms, then wait 3.5 ms. SHUTDOWN ping = MOSI low >= 12.5 ms.\n4. Set COMM_TIMEOUT and leave MSK_SYS unmasked so a hung MCU pulls NFAULT low."
+		(exclude_from_sim no)
+		(at 101.6 135.89 0)
+		(size 185.42 16.25)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "de10496f-f842-4d70-af10-4e5b74bd7098")
+	)
 	(junction
 		(at 121.92 104.14)
 		(diameter 0)

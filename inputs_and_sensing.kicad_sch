@@ -4765,6 +4765,100 @@
 		)
 		(uuid "f2cebed1-d8c2-4a3c-8007-5ce5ce459f83")
 	)
+	(text_box "DESIGN NOTE: SDC SENSE\n1. R23 10k from ~12 V -> ~1.1 mA LED. D7 protects the LED in reverse.\n2. R22 22k + C13 10 nF pull-up/filter. SDC_OK_N LOW = SDC closed.\n3. Firmware: balance only while SDC_OK_N is low."
+		(exclude_from_sim no)
+		(at 111.76 101.6 0)
+		(size 83.82 14.1)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "53b4f35a-c01b-45d2-87ec-11fd2b82bc55")
+	)
+	(text_box "DESIGN NOTE: BOARD NTC\n1. TH1 on the high side: BOARD_TEMP rises with temperature (~1.65 V at 25 C).\n2. R_NTC = 10k x (3.3/V - 1); B = 3380 K (NCP18XH103F03RB)."
+		(exclude_from_sim no)
+		(at 111.76 119.51 0)
+		(size 83.82 11.95)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "7bdbdfab-1211-4731-b7c7-51ebd2a4ec49")
+	)
+	(text_box "DESIGN NOTE: CURRENT SENSOR BUFFER\n1. U10 OPA2333 buffers UREF and UOUT; R28/R29 10k limit input fault current.\n2. R30/C16, R31/C17 1k/1 uF: ~160 Hz low-pass; the cap feeds the ADC sample.\n3. I = (CURRENT_OUT - CURRENT_REF) / sensitivity. Sample both channels together.\n4. OCD is the fast overcurrent path; this one is for SoC and logging."
+		(exclude_from_sim no)
+		(at 200.66 104.14 0)
+		(size 86.36 16.25)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "54a51d56-89cf-4f9b-80c9-59c15ef9eee0")
+	)
+	(text_box "LAYOUT NOTE:\n1. R23/D7 near J8. U10 and its RCs near J4.\n2. TH1 mid-board, away from connectors."
+		(exclude_from_sim no)
+		(at 200.66 124.2 0)
+		(size 86.36 12.45)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.4)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "c55651d9-1fe2-4ed6-a6bb-35488b0c39ba")
+	)
 	(junction
 		(at 248.92 71.12)
 		(diameter 0)
