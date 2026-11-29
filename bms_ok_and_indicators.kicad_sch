@@ -3895,6 +3895,16 @@
 		)
 		(uuid "88bc134c-5965-4769-850a-890d3745d36b")
 	)
+	(wire
+		(pts
+			(xy 208.28 104.14) (xy 218.44 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a1aa4c7-b10a-4fe2-9743-550dee236ea1")
+	)
 	(bus
 		(pts
 			(xy 281.94 114.3) (xy 279.4 116.84)
@@ -3997,7 +4007,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 104.14) (xy 195.58 104.14)
+			(xy 185.42 104.14) (xy 200.66 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4135,15 +4145,25 @@
 		)
 		(uuid "f64b4ed4-310d-4193-b194-483e0129b06b")
 	)
-	(wire
-		(pts
-			(xy 203.2 104.14) (xy 218.44 104.14)
+	(label "BMS_OK_LOGIC"
+		(at 236.22 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "04afbed2-bd62-457f-904f-7b5a28a57524")
+	)
+	(label "BMS_OK_LOGIC"
+		(at 236.22 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(uuid "ffdfd3cc-9fd1-4863-bdb3-7a4a232036a0")
+		(uuid "119bb244-c1c3-41bd-ac45-4d80e29d8841")
 	)
 	(label "NFAULT"
 		(at 236.22 127 0)
@@ -4175,25 +4195,15 @@
 		)
 		(uuid "5506e5b3-277f-4cf2-8b68-65240eeb6dc2")
 	)
-	(label "BMS_OK"
-		(at 236.22 119.38 0)
+	(label "BMS_OK_LOGIC"
+		(at 185.42 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "74bc4dbd-57e3-49bb-a792-a09e056fd964")
-	)
-	(label "BMS_OK"
-		(at 236.22 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a0350ed-5ee6-43d4-8beb-a7b490ddcf48")
+		(uuid "874afe33-4846-45a0-83fb-a8462db38e72")
 	)
 	(label "FB.BMS_OK"
 		(at 238.76 139.7 0)
@@ -6149,7 +6159,7 @@
 	)
 	(symbol
 		(lib_id "remote_crcw0805330rfkea:R_US")
-		(at 203.2 104.14 180)
+		(at 208.28 104.14 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -6160,7 +6170,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f34c528-ae9d-4120-80e2-2493272fd3f1")
 		(property "Reference" "R15"
-			(at 199.39 97.79 0)
+			(at 204.47 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6170,7 +6180,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 199.39 100.33 0)
+			(at 204.47 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6180,7 +6190,7 @@
 			)
 		)
 		(property "Footprint" "remote_crcw080510k0fkea:R_0805_2012Metric"
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,7 +6201,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6202,7 +6212,7 @@
 			)
 		)
 		(property "Description" "330 Ohms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film"
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6213,7 +6223,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay Dale"
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6224,7 +6234,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CRCW0805330RFKEA"
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6235,7 +6245,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6246,7 +6256,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6257,7 +6267,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6268,7 +6278,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6279,7 +6289,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6290,7 +6300,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6301,7 +6311,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6322,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6323,7 +6333,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6334,7 +6344,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 203.2 104.14 0)
+			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

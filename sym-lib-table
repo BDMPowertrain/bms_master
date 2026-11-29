@@ -45,4 +45,6 @@
 	(lib (name "remote_opa2333aidgkr") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/symbols/remote_opa2333aidgkr.kicad_sym") (options "") (descr "Remote download"))
 	(lib (name "remote_cl05a105ko5nnnc") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/symbols/remote_cl05a105ko5nnnc.kicad_sym") (options "") (descr "Remote download"))
 	(lib (name "remote_tfm-115-32-s-d-a-k-tr") (type "KiCad") (uri "${KIPRJMOD}/RemoteLibrary/symbols/remote_tfm-115-32-s-d-a-k-tr.kicad_sym") (options "") (descr "Remote download"))
+	(lib (name "Essentra_50M030050P006") (type "KiCad") (uri "${KIPRJMOD}/Essentra_50M030050P006.kicad_sym") (options "") (descr ""))
+	(lib (name "Harwin_R30-1611200") (type "KiCad") (uri "${KIPRJMOD}/Harwin_R30-1611200.kicad_sym") (options "") (descr ""))
 )

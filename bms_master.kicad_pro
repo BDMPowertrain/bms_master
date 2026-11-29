@@ -76,7 +76,20 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|111462500|105600000|face2a87-cded-4c62-bbb4-04457be46b7b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "malformed_courtyard|120992378|112792423|9bcd4a3a-791f-4c44-b220-df9d1ce8c803|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "skew_out_of_range|182250001|79493620|e9c91c17-3f19-446a-a1ff-eaf3c12f2853|00000000-0000-0000-0000-000000000000",
+          "Good enough at these speeds."
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -924,7 +937,7 @@
         "uuid": "f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
       }
     ],
-    "used_designators": "#PWR1-78,C1-19,CR1,D1-7,FID1-3,G1-3,H1-5,J1-9,R1-32,TH1,U1-17",
+    "used_designators": "#PWR1-78,C1-19,CR1,D1-7,FID1-3,G1-3,H1-20,J1-9,R1-32,TH1,U1-17",
     "variants": []
   },
   "sheets": [
