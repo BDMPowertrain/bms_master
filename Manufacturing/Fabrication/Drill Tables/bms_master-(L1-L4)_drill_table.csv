@@ -1,5 +1,5 @@
 Count,Hole Size,Plated,Hole Shape,Drill Layer Pair,Hole Type
-12,0.25mm (9.84mils),PTH,Round,L1 - L4,Via
-70,0.30mm (11.81mils),PTH,Round,L1 - L4,Via
+186,0.25mm (9.84mils),PTH,Round,L1 - L4,Via
+85,0.30mm (11.81mils),PTH,Round,L1 - L4,Via
 16,1.07mm (42.00mils),PTH,Round,L1 - L4,Pad
-Total 98,,,,,
+Total 287,,,,,
