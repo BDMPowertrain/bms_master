@@ -1,4 +1,4 @@
-ERC report (2026-11-29T23:09:53, Encoding UTF8)
+ERC report (2026-11-30T00:11:48, Encoding UTF8)
 
 ***** Sheet /
 [lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
@@ -157,6 +157,14 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
     ; warning
     @(2.54 mm, 1.4986 mm): Symbol U6 [SN74LVC2G04DCKR]
 
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(2.5654 mm, 1.0414 mm): Symbol R14 [R_US]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(2.5908 mm, 1.1684 mm): Symbol R16 [R_US]
+
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
     @(2.7178 mm, 1.0668 mm): Symbol #PWR045 [GND]
@@ -173,6 +181,14 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
     ; warning
     @(2.8194 mm, 1.7526 mm): Symbol #PWR055 [GND]
 
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(3.0226 mm, 1.4986 mm): Symbol R20 [R_US]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(3.0226 mm, 1.6002 mm): Symbol R21 [R_US]
+
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
     @(3.048 mm, 1.651 mm): Symbol #PWR054 [GND]
@@ -180,6 +196,14 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
     @(1.2446 mm, 0.7366 mm): Symbol #PWR034 [GND]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(1.778 mm, 0.8382 mm): Symbol R9 [R_US]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(1.778 mm, 1.3208 mm): Symbol R12 [R_US]
 
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
@@ -269,21 +293,33 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
     ; warning
     @(1.2192 mm, 0.508 mm): Symbol #PWR057 [+3V3]
 
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(1.6002 mm, 0.9144 mm): Symbol #PWR049 [GND]
+
 [lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
     ; warning
-    @(2.0066 mm, 0.4826 mm): Symbol #PWR077 [+3V3]
+    @(2.0574 mm, 0.4826 mm): Symbol #PWR077 [+3V3]
 
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
-    @(2.0066 mm, 0.889 mm): Symbol #PWR076 [GND]
+    @(2.0574 mm, 0.889 mm): Symbol #PWR076 [GND]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(2.1336 mm, 0.7112 mm): Symbol R30 [R_US]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(2.1336 mm, 0.7874 mm): Symbol R31 [R_US]
 
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
-    @(2.1336 mm, 0.6096 mm): Symbol #PWR075 [GND]
+    @(2.1844 mm, 0.6096 mm): Symbol #PWR075 [GND]
 
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
-    @(2.1844 mm, 0.9144 mm): Symbol #PWR073 [GND]
+    @(2.2352 mm, 0.9144 mm): Symbol #PWR073 [GND]
 
 [lib_symbol_mismatch]: Symbol '+12V' doesn't match copy in library 'power'
     ; warning
@@ -312,6 +348,10 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
     @(0.9398 mm, 1.778 mm): Symbol #PWR070 [GND]
+
+[lib_symbol_mismatch]: Symbol 'R_US' doesn't match copy in library 'remote_erj-2rkf1001x'
+    ; warning
+    @(1.016 mm, 1.2954 mm): Symbol R27 [R_US]
 
 [lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
     ; warning
@@ -410,7 +450,7 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
 ***** Sheet /Project Architecture/Com. Chip/
 [multiple_net_names]: Both +12V and 12V are attached to the same items; +12V will be used in the netlist
     ; warning
-    @(0.6096 mm, 0.6096 mm): Symbol #PWR024 Pin 1 [Power input, Line]
+    @(2.3368 mm, 0.5842 mm): Symbol #PWR023 Pin 1 [Power input, Line]
     @(0.635 mm, 0.635 mm): Hierarchical Label '12V'
 
 [multiple_net_names]: Both +5V and 5V are attached to the same items; +5V will be used in the netlist
@@ -618,4 +658,4 @@ ERC report (2026-11-29T23:09:53, Encoding UTF8)
 
 ***** Sheet /Project Architecture/Mechanical/
 ***** Sheet /Revision History/
- ** ERC messages: 135  Errors 0  Warnings 135
+ ** ERC messages: 145  Errors 0  Warnings 145
