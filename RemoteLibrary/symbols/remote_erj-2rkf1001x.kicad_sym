@@ -24,7 +24,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1 M"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56,7 +56,7 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+		(property "Description" "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78,7 +78,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "ERJ-2RKF1001X"
+		(property "Manufacturer Part Number" "ERJ-2RKF1004X"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
