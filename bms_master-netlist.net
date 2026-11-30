@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-649u0986/bms_master.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-maosw1na/bms_master.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -21,9 +21,9 @@
 		(textvar
 			(name "FABRICATION_NOTES") "FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	OUTLINE DEFINED IN SEPARATE GERBER FILE WITH\n	\"Edge_Cuts.GBR\" SUFFIX.\n\n	DIMENSIONS OF CIRCUMSIZED RECTANGLE SHOWN ON THIS\n	DRAWING FOR REFERENCE ONLY.\n\n2)	SEE SEPARATE DRILL FILES WITH \".DRL\" SUFFIX \n	FOR HOLE LOCATIONS.\n\n	SELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING \n	FOR REFERENCE ONLY.\n\n3)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS \n	SOLDERMASK OPENED IN GERBER.\n\n4)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:\n\n	BOARD SIZE				100.000 × 50.000 mm\n	BOARD THICKNESS		1.581 mm\n	TRACE WIDTH			0.200 mm\n	TRACE TO TRACE		-0.000 mm\n	MIN. HOLE (PTH)			0.250 mm\n	MIN. HOLE (NPTH)		1.400 mm\n	ANNULAR RING			0.150 mm\n	COPPER TO HOLE		0.254 mm\n	COPPER TO EDGE		0.500 mm\n	HOLE TO HOLE			0.254 mm")
 		(textvar
-			(name "GIT_HASH_PCB") "9ce0fed")
+			(name "GIT_HASH_PCB") "a5b3f4a")
 		(textvar
-			(name "GIT_HASH_SCH") "8e8a5cc")
+			(name "GIT_HASH_SCH") "a5b3f4a")
 		(textvar
 			(name "GIT_URL") "https://github.com/BDMPowertrain/bms_master")
 		(textvar
@@ -45,17 +45,16 @@
 		(textvar
 			(name "RELEASE_DATE_NUM") "2026-11-29")
 		(textvar
-			(name "RELEASE_TITLE_1") "Version 1.1.0 - 2026-11-30")
+			(name "RELEASE_TITLE_1") "Version 1.1.1 - 2026-11-30")
 		(textvar
-			(name "RELEASE_TITLE_2") "Version 1.0.0 - 2026-11-29")
+			(name "RELEASE_TITLE_2") "Version 1.1.0 - 2026-11-30")
 		(textvar
-			(name "RELEASE_TITLE_3")
-		)
+			(name "RELEASE_TITLE_3") "Version 1.0.0 - 2026-11-29")
 		(textvar
 			(name "RELEASE_TITLE_4")
 		)
 		(textvar
-			(name "REVISION") "1.1.0")
+			(name "REVISION") "1.1.1")
 		(textvar
 			(name "SHEET_NAME_1") "Cover Page")
 		(textvar
@@ -143,7 +142,7 @@
 			(title_block
 				(title)
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "bms_master.kicad_sch")
 				(comment
@@ -191,7 +190,7 @@
 			(title_block
 				(title "Block Diagram")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "Block Diagram.kicad_sch")
 				(comment
@@ -239,7 +238,7 @@
 			(title_block
 				(title "Project Architecture")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "Project Architecture.kicad_sch")
 				(comment
@@ -287,7 +286,7 @@
 			(title_block
 				(title "Connectors")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "connectors.kicad_sch")
 				(comment
@@ -335,7 +334,7 @@
 			(title_block
 				(title "Com. Chip")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "com_chip.kicad_sch")
 				(comment
@@ -383,7 +382,7 @@
 			(title_block
 				(title "Daisy Chain")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "daisy_chain.kicad_sch")
 				(comment
@@ -431,7 +430,7 @@
 			(title_block
 				(title "BMS_OK & Indicators")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "bms_ok_and_indicators.kicad_sch")
 				(comment
@@ -479,7 +478,7 @@
 			(title_block
 				(title "Inputs & Sensing")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "inputs_and_sensing.kicad_sch")
 				(comment
@@ -527,7 +526,7 @@
 			(title_block
 				(title "Mechanical")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "mechanical.kicad_sch")
 				(comment
@@ -575,7 +574,7 @@
 			(title_block
 				(title "Revision History")
 				(company "Blue Devil Motor Sports")
-				(rev "1.1.0")
+				(rev "1.1.1")
 				(date "Date")
 				(source "Revision History.kicad_sch")
 				(comment
