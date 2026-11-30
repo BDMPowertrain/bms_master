@@ -3371,7 +3371,7 @@
 		)
 		(uuid "3154a5b2-d423-4840-b6ad-01890ffc828f")
 	)
-	(text "Indcator Leds & Feedback"
+	(text "Indicator LEDs & Feedback"
 		(exclude_from_sim no)
 		(at 233.68 91.44 0)
 		(effects
