@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Inputs & Sensing")
-		(date "2026-10-20")
+		(date "2026-11-29")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
