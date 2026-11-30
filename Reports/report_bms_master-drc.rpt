@@ -1,5 +1,5 @@
 ** Drc report for bms_master.kicad_pcb **
-** Created on 2026-11-30T00:11:57 **
+** Created on 2026-11-30T00:22:46 **
 
 ** Found 6 DRC violations **
 [skew_out_of_range]: Skew between tracks out of range (rule 'Daisy skew' max skew 0.5000 mm; actual -2.9963 mm; target net length 6.6201 mm (from /Project Architecture/Connectors/COMH.N); actual 3.6239 mm)

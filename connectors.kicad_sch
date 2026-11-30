@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Connectors")
-		(date "2026-10-20")
+		(date "2026-11-29")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -3964,7 +3964,7 @@
 		)
 		(uuid "5f8d6fb1-d873-475c-bfb0-bfebf5c83008")
 	)
-	(text "BMS Comminication Connectors"
+	(text "BMS Communication Connectors"
 		(exclude_from_sim no)
 		(at 81.28 60.96 0)
 		(effects
@@ -3978,7 +3978,7 @@
 		)
 		(uuid "5faad021-a0c5-4bfa-be87-c2e100527160")
 	)
-	(text "Current Sensor & Passthough"
+	(text "Current Sensor & Passthrough"
 		(exclude_from_sim no)
 		(at 81.28 106.68 0)
 		(effects
@@ -3992,7 +3992,7 @@
 		)
 		(uuid "64478181-7df1-4d80-bdb0-c8670028401d")
 	)
-	(text "BMS Comminication Connectors"
+	(text "BMS Communication Connectors"
 		(exclude_from_sim no)
 		(at 139.7 127 0)
 		(effects
