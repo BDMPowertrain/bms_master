@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-98q8ui38/bms_master.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-649u0986/bms_master.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -21,7 +21,7 @@
 		(textvar
 			(name "FABRICATION_NOTES") "FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	OUTLINE DEFINED IN SEPARATE GERBER FILE WITH\n	\"Edge_Cuts.GBR\" SUFFIX.\n\n	DIMENSIONS OF CIRCUMSIZED RECTANGLE SHOWN ON THIS\n	DRAWING FOR REFERENCE ONLY.\n\n2)	SEE SEPARATE DRILL FILES WITH \".DRL\" SUFFIX \n	FOR HOLE LOCATIONS.\n\n	SELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING \n	FOR REFERENCE ONLY.\n\n3)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS \n	SOLDERMASK OPENED IN GERBER.\n\n4)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:\n\n	BOARD SIZE				100.000 × 50.000 mm\n	BOARD THICKNESS		1.581 mm\n	TRACE WIDTH			0.200 mm\n	TRACE TO TRACE		-0.000 mm\n	MIN. HOLE (PTH)			0.250 mm\n	MIN. HOLE (NPTH)		1.400 mm\n	ANNULAR RING			0.150 mm\n	COPPER TO HOLE		0.254 mm\n	COPPER TO EDGE		0.500 mm\n	HOLE TO HOLE			0.254 mm")
 		(textvar
-			(name "GIT_HASH_PCB") "563c54f")
+			(name "GIT_HASH_PCB") "9ce0fed")
 		(textvar
 			(name "GIT_HASH_SCH") "8e8a5cc")
 		(textvar
@@ -45,10 +45,9 @@
 		(textvar
 			(name "RELEASE_DATE_NUM") "2026-11-29")
 		(textvar
-			(name "RELEASE_TITLE_1") "Version 1.0.0 - 2026-11-29")
+			(name "RELEASE_TITLE_1") "Version 1.1.0 - 2026-11-30")
 		(textvar
-			(name "RELEASE_TITLE_2")
-		)
+			(name "RELEASE_TITLE_2") "Version 1.0.0 - 2026-11-29")
 		(textvar
 			(name "RELEASE_TITLE_3")
 		)
@@ -56,7 +55,7 @@
 			(name "RELEASE_TITLE_4")
 		)
 		(textvar
-			(name "REVISION") "1.0.0")
+			(name "REVISION") "1.1.0")
 		(textvar
 			(name "SHEET_NAME_1") "Cover Page")
 		(textvar
@@ -144,7 +143,7 @@
 			(title_block
 				(title)
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "bms_master.kicad_sch")
 				(comment
@@ -192,7 +191,7 @@
 			(title_block
 				(title "Block Diagram")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "Block Diagram.kicad_sch")
 				(comment
@@ -240,7 +239,7 @@
 			(title_block
 				(title "Project Architecture")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "Project Architecture.kicad_sch")
 				(comment
@@ -288,7 +287,7 @@
 			(title_block
 				(title "Connectors")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "connectors.kicad_sch")
 				(comment
@@ -336,7 +335,7 @@
 			(title_block
 				(title "Com. Chip")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "com_chip.kicad_sch")
 				(comment
@@ -384,7 +383,7 @@
 			(title_block
 				(title "Daisy Chain")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "daisy_chain.kicad_sch")
 				(comment
@@ -432,7 +431,7 @@
 			(title_block
 				(title "BMS_OK & Indicators")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "bms_ok_and_indicators.kicad_sch")
 				(comment
@@ -480,7 +479,7 @@
 			(title_block
 				(title "Inputs & Sensing")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "inputs_and_sensing.kicad_sch")
 				(comment
@@ -528,7 +527,7 @@
 			(title_block
 				(title "Mechanical")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "mechanical.kicad_sch")
 				(comment
@@ -576,7 +575,7 @@
 			(title_block
 				(title "Revision History")
 				(company "Blue Devil Motor Sports")
-				(rev "1.0.0")
+				(rev "1.1.0")
 				(date "Date")
 				(source "Revision History.kicad_sch")
 				(comment
@@ -10795,6 +10794,290 @@
 			)
 		)
 		(comp
+			(ref "R24")
+			(value "1 M")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+			(description "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "Panasonic Industry")
+				(field
+					(name "Manufacturer Part Number") "ERJ-2RKF1004X")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+				(field
+					(name "Description") "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(libsource
+				(lib "")
+				(part "R_US_1")
+				(description "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Panasonic Industry")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ERJ-2RKF1004X")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "54b27221-c851-4e0e-b030-10d01b3461d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "1 M")
+			(footprint "remote_erj-2ge0r00x:R_0402_1005Metric")
+			(datasheet "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+			(description "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			(fields
+				(field
+					(name "Manufacturer") "Panasonic Industry")
+				(field
+					(name "Manufacturer Part Number") "ERJ-2RKF1004X")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+				(field
+					(name "Description") "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(libsource
+				(lib "")
+				(part "R_US_1")
+				(description "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Panasonic Industry")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "ERJ-2RKF1004X")
+			)
+			(property
+				(name "Vendor")
+				(value "")
+			)
+			(property
+				(name "Vendor Part Number")
+				(value "")
+			)
+			(property
+				(name "Mass (g)")
+				(value "")
+			)
+			(property
+				(name "RQjC (C/W)")
+				(value "")
+			)
+			(property
+				(name "RQjC_top (C/W)")
+				(value "")
+			)
+			(property
+				(name "Temp_max (C)")
+				(value "")
+			)
+			(property
+				(name "Temp_min (C)")
+				(value "")
+			)
+			(property
+				(name "Power Dissipation (W)")
+				(value "")
+			)
+			(property
+				(name "Rate")
+				(value "")
+			)
+			(property
+				(name "SAP Code")
+				(value "")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Inputs & Sensing")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inputs_and_sensing.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Inputs & Sensing/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d/")
+			)
+			(tstamps "2b914d39-b491-4997-be49-39da06e48506")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "R26")
 			(value "10k")
 			(footprint "remote_rcs060359r0fkea:R_0603_1608Metric")
@@ -12742,6 +13025,73 @@
 					(name "Manufacturer") "YAGEO")
 				(field
 					(name "Manufacturer Part Number") "RC0402JR-0710KL")
+				(field
+					(name "Vendor")
+				)
+				(field
+					(name "Vendor Part Number")
+				)
+				(field
+					(name "Mass (g)")
+				)
+				(field
+					(name "RQjC (C/W)")
+				)
+				(field
+					(name "RQjC_top (C/W)")
+				)
+				(field
+					(name "Temp_max (C)")
+				)
+				(field
+					(name "Temp_min (C)")
+				)
+				(field
+					(name "Power Dissipation (W)")
+				)
+				(field
+					(name "Rate")
+				)
+				(field
+					(name "SAP Code")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "")
+			(part "R_US_1")
+			(description "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+			(docs "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "1 M")
+				(field
+					(name "Footprint") "remote_erj-2ge0r00x:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf")
+				(field
+					(name "Description") "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film")
+				(field
+					(name "Manufacturer") "Panasonic Industry")
+				(field
+					(name "Manufacturer Part Number") "ERJ-2RKF1004X")
 				(field
 					(name "Vendor")
 				)
@@ -16200,6 +16550,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R29")
 				(pin "1")
 				(pintype "passive")
@@ -16229,6 +16584,11 @@
 				(ref "J6")
 				(pin "2")
 				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -16738,6 +17098,16 @@
 			(node
 				(ref "R21")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
