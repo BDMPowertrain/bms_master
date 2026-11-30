@@ -33,4 +33,4 @@
 | Dimensions | 100.0 × 50.0 mm |
 | Company | Blue Devil Motor Sports |
 | Designer | Aidan Brzezinski |
-| Revision | 1.0.0 |
+| Revision | 1.1.0 |

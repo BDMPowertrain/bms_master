@@ -332,6 +332,327 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "R_US_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 3.81 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1 M"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Panasonic Industry"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "ERJ-2RKF1004X"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Vendor" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Vendor Part Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mass (g)" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "RQjC (C/W)" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "RQjC_top (C/W)" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temp_max (C)" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temp_min (C)" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Dissipation (W)" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rate" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SAP Code" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_US_1_0_1"
+				(polyline
+					(pts
+						(xy 1.524 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0) (xy 1.905 1.016) (xy 2.286 0) (xy 2.667 -1.016) (xy 3.048 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.048 0) (xy 3.429 1.016) (xy 3.81 0) (xy 4.191 -1.016) (xy 4.572 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.572 0) (xy 4.953 1.016) (xy 5.334 0) (xy 5.715 -1.016) (xy 6.096 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.096 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_US_1_1_1"
+				(pin passive line
+					(at 0 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+12V"
 			(power local)
 			(pin_numbers
@@ -4662,7 +4983,7 @@
 	)
 	(rectangle
 		(start 147.32 40.64)
-		(end 238.76 99.06)
+		(end 243.84 99.06)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -4860,13 +5181,13 @@
 		(uuid "f2cebed1-d8c2-4a3c-8007-5ce5ce459f83")
 	)
 	(junction
-		(at 218.44 71.12)
+		(at 223.52 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0bd85670-e5c4-4c4a-bf1c-7f0de0c339bc")
 	)
 	(junction
-		(at 213.36 55.88)
+		(at 218.44 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "25019c1a-2895-4129-b303-a358f9ffc18b")
@@ -4884,7 +5205,7 @@
 		(uuid "548ae906-268f-49ec-b114-2bd16dd21351")
 	)
 	(junction
-		(at 205.74 78.74)
+		(at 210.82 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "610ffa52-6c77-4ff7-bd98-91d0e2077037")
@@ -4896,10 +5217,28 @@
 		(uuid "86a46977-6eb3-4990-b3b4-847e86deb917")
 	)
 	(junction
+		(at 162.56 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fc8a27c-917b-44e9-b95a-b62bf895ad36")
+	)
+	(junction
 		(at 88.9 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9010b91a-0dd0-44fe-b6ec-d13c83b5edeb")
+	)
+	(junction
+		(at 157.48 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9081e7ca-62f2-423f-85b6-ac94fa771b32")
+	)
+	(junction
+		(at 160.02 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93086398-850a-4138-a840-72411d5034cd")
 	)
 	(junction
 		(at 88.9 63.5)
@@ -4908,7 +5247,7 @@
 		(uuid "a2c1d08f-570b-41bc-a05d-a4bc3d012c54")
 	)
 	(junction
-		(at 218.44 78.74)
+		(at 223.52 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdac8220-da88-4c1b-b3cc-b87e42410f56")
@@ -4920,7 +5259,7 @@
 		(uuid "fc420d13-9531-456b-84af-e9498f41d246")
 	)
 	(junction
-		(at 200.66 50.8)
+		(at 205.74 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe4c1d11-bd07-416f-9534-76bc06142d12")
@@ -4957,7 +5296,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 55.88) (xy 218.44 55.88)
+			(xy 218.44 55.88) (xy 223.52 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4987,7 +5326,17 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 83.82) (xy 200.66 83.82)
+			(xy 154.94 66.04) (xy 162.56 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25906eb7-7857-4d94-aff8-8ed091048af9")
+	)
+	(wire
+		(pts
+			(xy 203.2 83.82) (xy 205.74 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4997,7 +5346,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 71.12) (xy 223.52 71.12)
+			(xy 223.52 71.12) (xy 228.6 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5007,7 +5356,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 71.12) (xy 218.44 68.58)
+			(xy 223.52 71.12) (xy 223.52 68.58)
 		)
 		(stroke
 			(width 0)
@@ -5017,7 +5366,17 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 66.04) (xy 175.26 66.04)
+			(xy 160.02 91.44) (xy 162.56 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba14c46-8e45-4ce0-ad50-395961a4502b")
+	)
+	(wire
+		(pts
+			(xy 172.72 66.04) (xy 180.34 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5037,7 +5396,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 78.74) (xy 175.26 78.74)
+			(xy 172.72 78.74) (xy 180.34 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5047,7 +5406,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 78.74) (xy 160.02 78.74)
+			(xy 154.94 78.74) (xy 165.1 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5117,7 +5476,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 71.12) (xy 170.18 73.66)
+			(xy 175.26 71.12) (xy 175.26 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5157,6 +5516,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 88.9) (xy 157.48 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "638b3ad0-d9c6-40c6-9bb0-00a01edb5d0b")
+	)
+	(wire
+		(pts
 			(xy 121.92 66.04) (xy 127 66.04)
 		)
 		(stroke
@@ -5167,7 +5536,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 71.12) (xy 208.28 71.12)
+			(xy 203.2 71.12) (xy 213.36 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5187,6 +5556,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 66.04) (xy 165.1 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c8de9d-aafd-49ea-bd3f-0ae3f8c53f2d")
+	)
+	(wire
+		(pts
 			(xy 91.44 76.2) (xy 88.9 76.2)
 		)
 		(stroke
@@ -5197,17 +5576,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 66.04) (xy 160.02 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7943cd07-8ce0-41b1-bb2e-0b8d4aeff920")
-	)
-	(wire
-		(pts
-			(xy 175.26 83.82) (xy 172.72 83.82)
+			(xy 180.34 83.82) (xy 177.8 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5217,7 +5586,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 50.8) (xy 213.36 60.96)
+			(xy 218.44 50.8) (xy 218.44 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5237,7 +5606,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 71.12) (xy 218.44 71.12)
+			(xy 220.98 71.12) (xy 223.52 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5257,7 +5626,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 73.66) (xy 208.28 71.12)
+			(xy 213.36 73.66) (xy 213.36 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5267,7 +5636,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 73.66) (xy 208.28 73.66)
+			(xy 175.26 73.66) (xy 213.36 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5287,7 +5656,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 50.8) (xy 213.36 50.8)
+			(xy 215.9 50.8) (xy 218.44 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5307,13 +5676,23 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 93.98) (xy 205.74 93.98)
+			(xy 177.8 93.98) (xy 210.82 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "900c2097-9c51-401d-8908-60cf0e9932a1")
+	)
+	(wire
+		(pts
+			(xy 162.56 66.04) (xy 162.56 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9108cb3f-5168-4d6a-bec9-3adb63b15f94")
 	)
 	(wire
 		(pts
@@ -5327,7 +5706,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 83.82) (xy 200.66 88.9)
+			(xy 205.74 83.82) (xy 205.74 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5337,7 +5716,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 78.74) (xy 218.44 81.28)
+			(xy 223.52 78.74) (xy 223.52 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5347,7 +5726,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 48.26) (xy 200.66 50.8)
+			(xy 205.74 48.26) (xy 205.74 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5417,7 +5796,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 71.12) (xy 175.26 71.12)
+			(xy 175.26 71.12) (xy 180.34 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5427,7 +5806,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 78.74) (xy 208.28 78.74)
+			(xy 203.2 78.74) (xy 213.36 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5447,7 +5826,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 55.88) (xy 218.44 60.96)
+			(xy 223.52 55.88) (xy 223.52 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5464,6 +5843,16 @@
 			(type default)
 		)
 		(uuid "b7b6882c-7b97-4e33-9d94-bd509f7612f9")
+	)
+	(wire
+		(pts
+			(xy 162.56 88.9) (xy 162.56 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b91d64cb-99a4-4d1c-8385-d2c397a4f961")
 	)
 	(wire
 		(pts
@@ -5487,6 +5876,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 91.44) (xy 160.02 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4aa99b3-c9b5-473d-953e-711f6b74f01a")
+	)
+	(wire
+		(pts
 			(xy 38.1 73.66) (xy 40.64 73.66)
 		)
 		(stroke
@@ -5497,7 +5896,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 50.8) (xy 200.66 50.8)
+			(xy 208.28 50.8) (xy 205.74 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5507,7 +5906,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 88.9) (xy 218.44 91.44)
+			(xy 223.52 88.9) (xy 223.52 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5517,7 +5916,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 78.74) (xy 205.74 93.98)
+			(xy 210.82 78.74) (xy 210.82 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5557,7 +5956,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 78.74) (xy 218.44 78.74)
+			(xy 220.98 78.74) (xy 223.52 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5577,7 +5976,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 83.82) (xy 172.72 93.98)
+			(xy 177.8 83.82) (xy 177.8 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5587,7 +5986,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 66.04) (xy 200.66 66.04)
+			(xy 203.2 66.04) (xy 205.74 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5597,7 +5996,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 50.8) (xy 200.66 66.04)
+			(xy 205.74 50.8) (xy 205.74 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5607,7 +6006,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 78.74) (xy 223.52 78.74)
+			(xy 223.52 78.74) (xy 228.6 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5624,6 +6023,16 @@
 			(type default)
 		)
 		(uuid "f8004a7a-53df-4f6c-9eca-02ac5a201e88")
+	)
+	(wire
+		(pts
+			(xy 157.48 78.74) (xy 157.48 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98db488-df1a-442c-b62d-80351e408eea")
 	)
 	(wire
 		(pts
@@ -5656,7 +6065,7 @@
 		(uuid "fe6c7fa3-9346-469f-8889-149066af7321")
 	)
 	(label "+IN_B"
-		(at 167.64 78.74 0)
+		(at 172.72 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5666,7 +6075,7 @@
 		(uuid "3830b50c-e346-4103-afeb-bef0a7a61722")
 	)
 	(label "OUT_B"
-		(at 203.2 78.74 180)
+		(at 208.28 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5676,7 +6085,7 @@
 		(uuid "a2087799-10c5-4a10-8bc4-c2119f1a1013")
 	)
 	(label "+IN_A"
-		(at 167.64 66.04 0)
+		(at 172.72 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5686,7 +6095,7 @@
 		(uuid "f24959f4-56ed-4949-800f-23ac9a1e2c8c")
 	)
 	(label "OUT_A"
-		(at 203.2 71.12 180)
+		(at 208.28 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5755,7 +6164,7 @@
 	)
 	(hierarchical_label "CURRENT_REF"
 		(shape output)
-		(at 223.52 71.12 0)
+		(at 228.6 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5811,7 +6220,7 @@
 	)
 	(hierarchical_label "CURRENT_OUT"
 		(shape output)
-		(at 223.52 78.74 0)
+		(at 228.6 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6421,7 +6830,7 @@
 	(symbol
 		(lib_name "RT0402BRD0710KL_1")
 		(lib_id "remote_rc0402jr-0710kl:RT0402BRD0710KL")
-		(at 160.02 66.04 0)
+		(at 165.1 66.04 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -6432,7 +6841,7 @@
 		(fields_autoplaced yes)
 		(uuid "17dbb113-89d7-42ac-b91c-ebf6d1a15aad")
 		(property "Reference" "R28"
-			(at 163.83 59.69 0)
+			(at 168.91 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6442,7 +6851,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 163.83 62.23 0)
+			(at 168.91 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6452,7 +6861,7 @@
 			)
 		)
 		(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6463,7 +6872,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6474,7 +6883,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6485,7 +6894,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6905,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "RC0402JR-0710KL"
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6507,7 +6916,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6518,7 +6927,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6529,7 +6938,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6540,7 +6949,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6551,7 +6960,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6562,7 +6971,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6573,7 +6982,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6584,7 +6993,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6595,7 +7004,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +7015,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 160.02 66.04 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6633,7 +7042,7 @@
 	)
 	(symbol
 		(lib_id "remote_erj-2rkf1001x:R_US")
-		(at 208.28 71.12 0)
+		(at 213.36 71.12 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -6643,7 +7052,7 @@
 		(dnp no)
 		(uuid "2099fcff-50b4-4e5b-bc23-bd17e0b561fd")
 		(property "Reference" "R30"
-			(at 212.09 68.58 0)
+			(at 217.17 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6653,7 +7062,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 212.09 73.66 0)
+			(at 217.17 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6663,7 +7072,7 @@
 			)
 		)
 		(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,7 +7083,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6685,7 +7094,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6696,7 +7105,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Industry"
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6707,7 +7116,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "ERJ-2RKF1001X"
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6718,7 +7127,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6729,7 +7138,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6740,7 +7149,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6751,7 +7160,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6762,7 +7171,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6773,7 +7182,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6784,7 +7193,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6795,7 +7204,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6806,7 +7215,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,7 +7226,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 208.28 71.12 0)
+			(at 213.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6843,8 +7252,9 @@
 		)
 	)
 	(symbol
+		(lib_name "R_US_1")
 		(lib_id "remote_erj-2rkf1001x:R_US")
-		(at 208.28 78.74 0)
+		(at 157.48 81.28 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -6852,29 +7262,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2cad77e8-f186-4107-ab04-6e9f9cbc531a")
-		(property "Reference" "R31"
-			(at 212.09 76.2 0)
+		(uuid "2b914d39-b491-4997-be49-39da06e48506")
+		(property "Reference" "R25"
+			(at 152.4 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 212.09 81.28 0)
+		(property "Value" "1 M"
+			(at 152.4 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6885,7 +7297,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6895,8 +7307,8 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
-			(at 208.28 78.74 0)
+		(property "Description" "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6907,7 +7319,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic Industry"
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6917,8 +7329,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "ERJ-2RKF1001X"
-			(at 208.28 78.74 0)
+		(property "Manufacturer Part Number" "ERJ-2RKF1004X"
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6929,7 +7341,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6940,7 +7352,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6951,7 +7363,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6962,7 +7374,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6973,7 +7385,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6984,7 +7396,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6995,7 +7407,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7006,7 +7418,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7017,7 +7429,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7028,7 +7440,218 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 208.28 78.74 0)
+			(at 157.48 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05a10577-6a4b-4277-8900-632d96bf3517")
+		)
+		(pin "2"
+			(uuid "6a47e860-3994-45fd-a82e-126d92db3c20")
+		)
+		(instances
+			(project "bms_master"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "remote_erj-2rkf1001x:R_US")
+		(at 213.36 78.74 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2cad77e8-f186-4107-ab04-6e9f9cbc531a")
+		(property "Reference" "R31"
+			(at 217.17 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 217.17 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic Industry"
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "ERJ-2RKF1001X"
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor Part Number" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mass (g)" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC (C/W)" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC_top (C/W)" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_max (C)" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_min (C)" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation (W)" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rate" ""
+			(at 213.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SAP Code" ""
+			(at 213.36 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +7969,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 213.36 60.96 0)
+		(at 218.44 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7356,7 +7979,7 @@
 		(dnp no)
 		(uuid "46fc0039-0d51-4826-9787-46b36c1539a0")
 		(property "Reference" "#PWR075"
-			(at 213.36 67.31 0)
+			(at 218.44 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7367,7 +7990,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 213.36 64.77 0)
+			(at 218.44 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7377,7 +8000,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 60.96 0)
+			(at 218.44 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7388,7 +8011,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 60.96 0)
+			(at 218.44 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +8022,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
-			(at 213.36 60.96 0)
+			(at 218.44 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7714,6 +8337,221 @@
 		)
 	)
 	(symbol
+		(lib_name "R_US_1")
+		(lib_id "remote_erj-2rkf1001x:R_US")
+		(at 162.56 81.28 90)
+		(mirror x)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54b27221-c851-4e0e-b030-10d01b3461d6")
+		(property "Reference" "R24"
+			(at 167.64 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1 M"
+			(at 167.64 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Automotive AEC-Q200 Thick Film"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic Industry"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "ERJ-2RKF1004X"
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor Part Number" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mass (g)" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC (C/W)" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RQjC_top (C/W)" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_max (C)" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temp_min (C)" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation (W)" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rate" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SAP Code" ""
+			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcfd0172-159d-415a-8444-b0d5fb90ba0d")
+		)
+		(pin "2"
+			(uuid "0a4f2ba5-4706-46bb-9a47-4bc1b398594d")
+		)
+		(instances
+			(project "bms_master"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "remote_crcw060322k0fkea:R_US")
 		(at 121.92 60.96 90)
 		(unit 1)
@@ -7929,7 +8767,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 218.44 91.44 0)
+		(at 223.52 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7939,7 +8777,7 @@
 		(dnp no)
 		(uuid "75e221ec-44ac-4799-8840-a196d01c6d2c")
 		(property "Reference" "#PWR073"
-			(at 218.44 97.79 0)
+			(at 223.52 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7950,7 +8788,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 95.25 0)
+			(at 223.52 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7960,7 +8798,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 91.44 0)
+			(at 223.52 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7971,7 +8809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 91.44 0)
+			(at 223.52 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7982,7 +8820,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
-			(at 218.44 91.44 0)
+			(at 223.52 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8006,7 +8844,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 88.9 0)
+		(at 205.74 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8016,7 +8854,7 @@
 		(dnp no)
 		(uuid "7aa58f0d-7287-4a2b-857a-012fe91661a4")
 		(property "Reference" "#PWR076"
-			(at 200.66 95.25 0)
+			(at 205.74 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8027,7 +8865,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 92.71 0)
+			(at 205.74 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8037,7 +8875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 88.9 0)
+			(at 205.74 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8048,7 +8886,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 88.9 0)
+			(at 205.74 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8059,7 +8897,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
-			(at 200.66 88.9 0)
+			(at 205.74 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8083,7 +8921,7 @@
 	)
 	(symbol
 		(lib_id "remote_cl05a105ko5nnnc:C")
-		(at 218.44 88.9 90)
+		(at 223.52 88.9 90)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -8094,7 +8932,7 @@
 		(fields_autoplaced yes)
 		(uuid "80d866ad-295f-47f9-8ceb-746ce26f8b8c")
 		(property "Reference" "C17"
-			(at 220.98 83.82 90)
+			(at 226.06 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8105,7 +8943,7 @@
 			)
 		)
 		(property "Value" "1 µF"
-			(at 220.98 86.36 90)
+			(at 226.06 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8116,7 +8954,7 @@
 			)
 		)
 		(property "Footprint" "remote_cl05a105ko5nnnc:C_0402_1005Metric"
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8127,7 +8965,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf"
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8138,7 +8976,7 @@
 			)
 		)
 		(property "Description" "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8149,7 +8987,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8160,7 +8998,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05A105KO5NNNC"
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8171,7 +9009,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8182,7 +9020,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8193,7 +9031,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8204,7 +9042,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8215,7 +9053,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8226,7 +9064,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8237,7 +9075,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8248,7 +9086,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8259,7 +9097,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8270,7 +9108,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 218.44 88.9 0)
+			(at 223.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8532,7 +9370,7 @@
 	(symbol
 		(lib_name "RT0402BRD0710KL_1")
 		(lib_id "remote_rc0402jr-0710kl:RT0402BRD0710KL")
-		(at 160.02 78.74 0)
+		(at 165.1 78.74 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -8543,7 +9381,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa639fcc-d162-418f-b852-21b5db9d6804")
 		(property "Reference" "R29"
-			(at 163.83 72.39 0)
+			(at 168.91 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8553,7 +9391,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 163.83 74.93 0)
+			(at 168.91 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8563,7 +9401,7 @@
 			)
 		)
 		(property "Footprint" "remote_erj-2ge0r00x:R_0402_1005Metric"
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8574,7 +9412,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8585,7 +9423,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) Moisture Resistant Thick Film"
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8596,7 +9434,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8607,7 +9445,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "RC0402JR-0710KL"
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8618,7 +9456,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8629,7 +9467,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8640,7 +9478,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +9489,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8662,7 +9500,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8673,7 +9511,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8684,7 +9522,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8695,7 +9533,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8706,7 +9544,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8717,7 +9555,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 160.02 78.74 0)
+			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8744,7 +9582,7 @@
 	)
 	(symbol
 		(lib_id "remote_opa2333aidgkr:OPA2333AIDGKR")
-		(at 175.26 66.04 0)
+		(at 180.34 66.04 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -8755,7 +9593,7 @@
 		(fields_autoplaced yes)
 		(uuid "ac26e497-1cc5-4eba-b6ba-dd2a92ed0c68")
 		(property "Reference" "U10"
-			(at 186.69 58.42 0)
+			(at 191.77 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8765,7 +9603,7 @@
 			)
 		)
 		(property "Value" "OPA2333AIDGKR"
-			(at 186.69 60.96 0)
+			(at 191.77 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8775,7 +9613,7 @@
 			)
 		)
 		(property "Footprint" "remote_opa2333aidgkr:SOP65P490X110-8N"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8786,7 +9624,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa2333.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795226462320&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa2333"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8797,7 +9635,7 @@
 			)
 		)
 		(property "Description" "CMOS, Zero-Drift Amplifier 2 Circuit Rail-to-Rail 8-VSSOP"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8808,7 +9646,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/opa2333"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8820,7 +9658,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8832,7 +9670,7 @@
 			)
 		)
 		(property "MPN" "OPA2333AIDGKR"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8844,7 +9682,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/OPA2333AIDGKR/Texas+Instruments/view-part/"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8856,7 +9694,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8867,7 +9705,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "OPA2333AIDGKR"
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +9716,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8889,7 +9727,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8900,7 +9738,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8911,7 +9749,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8922,7 +9760,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +9771,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8944,7 +9782,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8955,7 +9793,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8966,7 +9804,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,7 +9815,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 175.26 66.04 0)
+			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9022,7 +9860,7 @@
 	)
 	(symbol
 		(lib_id "remote_gcm155r71h104ke02j:C")
-		(at 203.2 50.8 0)
+		(at 208.28 50.8 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -9033,7 +9871,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb2c6f41-4828-4466-9a36-1c5e2e40e2d7")
 		(property "Reference" "C18"
-			(at 207.01 44.45 0)
+			(at 212.09 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9043,7 +9881,7 @@
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 207.01 46.99 0)
+			(at 212.09 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9053,7 +9891,7 @@
 			)
 		)
 		(property "Footprint" "remote_cl05a105ko5nnnc:C_0402_1005Metric"
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9064,7 +9902,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71H104KE02-01A-EN_PDF_CERAMICCAPACITORSMD"
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9075,7 +9913,7 @@
 			)
 		)
 		(property "Description" "0.1 uF (100nF) ±10% 50V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9924,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9097,7 +9935,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "GCM155R71H104KE02J"
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9108,7 +9946,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9119,7 +9957,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9130,7 +9968,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9141,7 +9979,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9152,7 +9990,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9163,7 +10001,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9174,7 +10012,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9185,7 +10023,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9196,7 +10034,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9207,7 +10045,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 203.2 50.8 0)
+			(at 208.28 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9227,6 +10065,84 @@
 			(project "bms_master"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf75d555-bdf2-4101-b1fe-14ad32cc3bd1")
+		(property "Reference" "#PWR049"
+			(at 160.02 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
+			(at 160.02 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86492054-837f-4f42-818a-09de59a80594")
+		)
+		(instances
+			(project "bms_master"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/bb46ac31-a623-4eaf-8eca-42657e99693d"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -9662,7 +10578,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 200.66 48.26 0)
+		(at 205.74 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9673,7 +10589,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2b53546-0633-4787-aa90-6a00bb2234ca")
 		(property "Reference" "#PWR077"
-			(at 200.66 52.07 0)
+			(at 205.74 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9684,7 +10600,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 200.66 43.18 0)
+			(at 205.74 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9694,7 +10610,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 48.26 0)
+			(at 205.74 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9705,7 +10621,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 48.26 0)
+			(at 205.74 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9716,7 +10632,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a local label with name \"+3V3\""
-			(at 200.66 48.26 0)
+			(at 205.74 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10108,7 +11024,7 @@
 	)
 	(symbol
 		(lib_id "remote_cl05a105ko5nnnc:C")
-		(at 218.44 68.58 90)
+		(at 223.52 68.58 90)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -10119,7 +11035,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3d14cf6-a955-4e47-8936-51a5d9c29905")
 		(property "Reference" "C16"
-			(at 220.98 63.5 90)
+			(at 226.06 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10130,7 +11046,7 @@
 			)
 		)
 		(property "Value" "1 µF"
-			(at 220.98 66.04 90)
+			(at 226.06 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10141,7 +11057,7 @@
 			)
 		)
 		(property "Footprint" "remote_cl05a105ko5nnnc:C_0402_1005Metric"
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10152,7 +11068,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05A105KO5NNNC_Spec_5-2-19.pdf"
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10163,7 +11079,7 @@
 			)
 		)
 		(property "Description" "1 uF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10174,7 +11090,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10185,7 +11101,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05A105KO5NNNC"
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10196,7 +11112,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10207,7 +11123,7 @@
 			)
 		)
 		(property "Vendor Part Number" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10218,7 +11134,7 @@
 			)
 		)
 		(property "Mass (g)" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10229,7 +11145,7 @@
 			)
 		)
 		(property "RQjC (C/W)" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10240,7 +11156,7 @@
 			)
 		)
 		(property "RQjC_top (C/W)" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10251,7 +11167,7 @@
 			)
 		)
 		(property "Temp_max (C)" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10262,7 +11178,7 @@
 			)
 		)
 		(property "Temp_min (C)" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10273,7 +11189,7 @@
 			)
 		)
 		(property "Power Dissipation (W)" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10284,7 +11200,7 @@
 			)
 		)
 		(property "Rate" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10295,7 +11211,7 @@
 			)
 		)
 		(property "SAP Code" ""
-			(at 218.44 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
