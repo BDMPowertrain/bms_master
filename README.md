@@ -8,7 +8,7 @@
 
 <p align="center" width="100%">
   <a href="https://github.com/BDMPowertrain/bms_master/actions/workflows/ci.yaml">
-    <img alt="CI Badge" src="https://github.com/BDMPowertrain/bms_master/actions/workflows/ci.yaml/badge.svg?branch=dev">
+    <img alt="CI Badge" src="https://github.com/BDMPowertrain/bms_master/actions/workflows/ci.yaml/badge.svg?branch=main">
   </a>
 </p>
 
@@ -33,4 +33,4 @@
 | Dimensions | 100.0 × 50.0 mm |
 | Company | Blue Devil Motor Sports |
 | Designer | Aidan Brzezinski |
-| Revision | + (Unreleased) |
+| Revision | 1.0.0 |

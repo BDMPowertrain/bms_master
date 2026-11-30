@@ -1,10 +1,7 @@
 ** Drc report for bms_master.kicad_pcb **
-** Created on 2026-11-29T17:32:56 **
+** Created on 2026-11-29T23:10:02 **
 
 ** Found 6 DRC violations **
-[skew_out_of_range]: Skew between tracks out of range (rule 'Daisy skew' max skew 0.5000 mm; actual -2.4899 mm; target net length 6.6201 mm (from /Project Architecture/Connectors/COMH.N); actual 4.1303 mm)
-    ; error
-    @(180.14655 mm, 78.39655 mm): Track [/Project Architecture/Connectors/COMH.P] on L1, length 0.6423 mm
 [lib_footprint_mismatch]: Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'
     ; warning
     @(102.75 mm, 70.99362 mm): Footprint FID2
@@ -14,11 +11,14 @@
 [lib_footprint_mismatch]: Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'
     ; warning
     @(158.75 mm, 114.99362 mm): Footprint FID1
+[skew_out_of_range]: Skew between tracks out of range (rule 'Daisy skew' max skew 0.5000 mm; actual -2.4899 mm; target net length 6.6201 mm (from /Project Architecture/Connectors/COMH.N); actual 4.1303 mm)
+    ; error (excluded)
+    @(180.14655 mm, 78.39655 mm): Track [/Project Architecture/Connectors/COMH.P] on L1, length 0.6423 mm
 [lib_footprint_mismatch]: Footprint 'SOP65P490X110-8N' does not match copy in library 'remote_opa2333aidgkr'
-    ; warning
+    ; warning (excluded)
     @(111.25 mm, 105.6 mm): Footprint U10
 [malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
-    ; warning
+    ; warning (excluded)
     @(120.992378 mm, 112.79242 mm): Footprint U6
 
 ** Found 0 unconnected pads **
